@@ -1,87 +1,6 @@
 {
  "episodios": [
   {
-   "data": "2026-11-22",
-   "gerado_em": "2026-11-22T14:47:32-03:00",
-   "noticias": [
-    {
-     "titulo": "CNJ apresenta nova regra geral para gestão de precatórios",
-     "link": "https://www.jota.info/justica/cnj-apresenta-nova-regra-geral-para-gestao-de-precatorios"
-    },
-    {
-     "titulo": "Falta de 'ambição': Delegação brasileira critica resultado final da COP31; veja falas das autoridades",
-     "link": "https://g1.globo.com/meio-ambiente/noticia/2026/11/22/cop31-fracasso-brasil-turquia.ghtml"
-    },
-    {
-     "titulo": "Manifestantes marcham em Lisboa contra aumento no custo de vida",
-     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-marcham-em-lisboa-contra-aumento-no-custo-de-vida"
-    },
-    {
-     "titulo": "Fiéis são hospitalizados após vazamento de gás em igreja na Alemanha",
-     "link": "https://www.dw.com/pt-br/fiéis-são-hospitalizados-após-vazamento-de-gás-em-igreja-na-alemanha/a-80014673?maca=bra-rss-br-all-1030-xml-mrss"
-    },
-    {
-     "titulo": "Ovelhas entre painéis solares? Entenda a tendência que une geração de energia e criação de animais",
-     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/22/ovelhas-entre-paineis-solares-entenda-a-tendencia-que-une-geracao-de-energia-e-criacao-de-animais.ghtml"
-    },
-    {
-     "titulo": "Serviço Geológico do Brasil traz retorno de R$ 14 por real investido",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/servico-geologico-do-brasil-traz-retorno-de-r-14-por-real-investido"
-    },
-    {
-     "titulo": "Dólar chega a R$ 5,78 e fecha no maior nível desde abril de 2025; Ibovespa avança",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSEFyRnlNTGgxYVBoT3RtWmFkUlk5M1pYeXZxdmRSNFFfajZmSVFMMnYwR1VfX0MtM3Z1VzRrS3RkVlpYbDlfdDFiYnd5ZU84QzctUUZkOTFWZmVLZnpiQTNNY1QyenFSUTZEclVYV3RQVF9zdmY3X3M5bTFEaktuY0FIbUpadnNFS3dNSW1zSERPUEhMS0RNOVk5UDYtdldvMTdHSXRJaHNsek9VbXlrZkYzdWNSakVvUjB6UUs4M01QY19BZ1NPVnR5WWZhUDh3RENjTWNWMXF5STFXcmJkQWxyTk5kUWl6NzdZanBoaWNMdzQ?oc=5"
-    },
-    {
-     "titulo": "Fim de ano pode abrir 530 mil vagas temporárias; número de contratações deve crescer 1,5% em relação a 2025",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/21/fim-de-ano-deve-abrir-530-mil-vagas-temporarias-20percent-dos-trabalhadores-podem-ser-efetivados.ghtml"
-    },
-    {
-     "titulo": "Guardiola em Salvador, samba com Gilberto Gil e vê o Bahia perder",
-     "link": "https://tvsimbrasil.com.br/ba/salvador/pop/noticia/2026/11/22/guardiola-samba-gilberto-gil-bahia-perder-salvador"
-    },
-    {
-     "titulo": "Carnaval 2027: Corte Momesca é eleita em Rio Claro",
-     "link": "https://www.jornalcidade.net/rc/carnaval-27-corte-momesca-e-eleita-em-rio-claro/297057/"
-    },
-    {
-     "titulo": "Ataque russo perto de Kiev, na Ucrânia, atinge prédio de apartamentos e deixa mortos e feridos",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/22/ataque-russo-kiev-ucrania.ghtml"
-    },
-    {
-     "titulo": "Pente experimental estimula crescimento capilar e supera tratamentos convencionais em ratos",
-     "link": "https://www.dw.com/pt-br/pente-experimental-estimula-crescimento-capilar-e-supera-tratamentos-convencionais-em-ratos/a-80014577?maca=bra-rss-br-all-1030-xml-mrss"
-    },
-    {
-     "titulo": "ICMS sobre o diesel acumula alta de 735,7% desde 2002, acima da inflação acumulada",
-     "link": "https://www.infomoney.com.br/economia/icms-sobre-o-diesel-acumula-alta-de-7357-desde-2002-acima-da-inflacao-acumulada/"
-    },
-    {
-     "titulo": "Dólar fecha a R$ 5,93 e tem sexta alta seguida, mesmo após BC vender US$ 1 bilhão; Ibovespa cai",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObmxxbUF3al9kc2FWZUtoWlNTWmdVa2VvWWRRMVFyU004NVFXaUFpME1pMG5TYkQxdVBLNkN1Z3N5dlhmN0ZaODlnUnkzeE1PSjlEbWpEOG00bUlhZ3F6TnJoUWk5MHV6YVBGSXIxZ3p5RE9MSGtIV04wdFhtREYyUkp6LTAtN1N1aHEtMG1RUDkzM18tb29yZEFkd3puV21wYU9hdGpRYW5qVFpYUkRfVk43YUlxNnFKWHg0cHowcktRZw?oc=5"
-    },
-    {
-     "titulo": "EUA buscam respostas sobre venda de chips da Nvidia para China, diz secretário",
-     "link": "https://www.infomoney.com.br/mundo/eua-buscam-respostas-sobre-venda-de-chips-da-nvidia-para-china-diz-secretario/"
-    },
-    {
-     "titulo": "El Niño: fortes chuvas causam inundações e afetam mais de 7 mil em Galápagos",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/22/el-nino-galapagos-chuvas.ghtml"
-    },
-    {
-     "titulo": "Contra os compactos, Cidade do México quer moradias sociais de pelo menos 60 m²",
-     "link": "https://www.infomoney.com.br/mundo/contra-os-compactos-cidade-do-mexico-quer-moradias-sociais-de-pelo-menos-60-m%c2%b2/"
-    }
-   ],
-   "roteiro": "ANA: Domingo de sol tímido na janela e tá no ar a edição de hoje do Radar Panorama, seu podcast diário de notícias, domingo, 22 de novembro de 2026. Eu sou a Ana, sempre atenta aos detalhes de cada fato.\n\nCLARA: E eu sou a Clara, a postos pra descomplicar o noticiário com leveza e um café fresco.\n\nANA: Domingo pede ritmo tranquilo.\n\nCLARA: Nem sempre dá.\n\nANA: É verdade. O movimento da informação não folga no fim de semana.\n\nCLARA: Nem um minuto.\n\nANA: Hoje o destaque vai direto pras notícias da saúde do antigo chefe do Planalto em Brasília.\n\nCLARA: Um assunto que exige cuidado.\n\nANA: E que acompanhamos desde ontem.\n\nCLARA: Quer começar por lá?\n\nANA: Vamos direto ao ponto.\n\n---\n\nANA: O boletim médico divulgado nesta tarde de domingo trouxe novas informações sobre o estado de saúde de Jair Bolsonaro.\n\nCLARA: Ele continua internado na UTI do Hospital DF Star, na capital federal.\n\nANA: Isso. A equipe médica confirmou que o quadro clínico no momento é considerado estável.\n\nCLARA: Ontem a gente acompanhou a entrada de emergência dele na unidade por causa de fortes dores abdominais.\n\nANA: Exato. O diagnóstico oficial é de abdômen agudo obstrutivo.\n\nCLARA: O paciente segue em jejum oral e recebendo medicação de suporte nutricional por via intravenosa.\n\nANA: Além disso, os médicos mantiveram a sonda gástrica pra drenagem.\n\nCLARA: Peraí, essa sonda é pra aliviar a pressão no estômago?\n\nANA: Perfeito. Quando o intestino trava por algum motivo, o conteúdo digestivo fica acumulado e não consegue seguir o caminho natural.\n\nCLARA: Tipo um cano entupido na rede de esgoto?\n\nANA: É por aí. Se você fecha a saída de um cano, o líquido represa e faz pressão pra trás.\n\nCLARA: Aí a sonda entra pra esvaziar tudo por cima e evitar que o órgão se rompa.\n\nANA: Exatamente isso. Os médicos usam o tubo pra retirar aquele acúmulo de líquido e gás, reduzindo a dor e a distensão do abdômen.\n\nCLARA: E o motivo dessa trava toda?\n\nANA: Os médicos explicam que o problema está ligado a cicatrizes internas de cirurgias antigas.\n\nCLARA: Aquelas aderências que ficaram depois das intervenções no abdômen por conta da facada de dois mil e dezoito.\n\nANA: Precisamente. O tecido cicatricial pode criar pontes de carne que grudam uma alça do intestino na outra.\n\nCLARA: Entendi. A alça dobra, perde o movimento normal e o trânsito para de funcionar.\n\nANA: O boletim deste domingo foi assinado por uma equipe de cinco especialistas, incluindo o cardiologista Brasil Caiado e o cirurgião Claudio Birolini.\n\nCLARA: E não há previsão de alta.\n\nANA: Nenhuma previsão. Os médicos continuam avaliando se a resposta ao tratamento clínico vai dispensar um novo procedimento cirúrgico.\n\nCLARA: Que tenso.\n\nANA: Na parte jurídica, o ministro Alexandre de Moraes despachou autorizando a visita diária dos filhos.\n\nCLARA: O parlamentar Carlos Bolsonaro, Jair Renan e a filha menor de idade.\n\nANA: Isso. O ministro acolheu o pedido da defesa, mas manteve regras rígidas de segurança na UTI.\n\nCLARA: Nada de eletrônicos no quarto.\n\nANA: Exato. Celulares, gravadores e câmeras fotográficas estão proibidos pra qualquer visitante durante a permanência no hospital.\n\nCLARA: Faz sentido pra preservar a privacidade do ambiente hospitalar e evitar o vazamento de fotos de um paciente na UTI.\n\nANA: É o procedimento padrão estipulado pela decisão judicial.\n\nCLARA: Lembrando que Bolsonaro cumpre pena em prisão domiciliar humanitária desde março deste ano.\n\nANA: Medida concedida pelo próprio Supremo em função do histórico delicado de saúde.\n\nCLARA: Vamos seguir acompanhando qualquer alteração na condição do paciente ao longo das próximas horas.\n\nANA: O quadro exige atenção contínua dos médicos.\n\n---\n\nANA: No Congresso, o início da semana promete votação decisiva na Câmara dos Deputados logo no primeiro horário.\n\nCLARA: Votação em plena segunda-feira?\n\nANA: Pois é. O presidente da Casa, Hugo Motta, decidiu convocar a sessão pra analisar o projeto de ajuste fiscal.\n\nCLARA: Isso costuma ser bem raro.\n\nANA: Votações de grande impacto normalmente ficam concentradas entre terça e quinta-feira.\n\nCLARA: Por que essa pressa toda agora?\n\nANA: O objetivo é encerrar a tramitação antes que a pauta do fim de ano fique totalmente sobrecarregada pelas discussões do Orçamento.\n\nCLARA: O texto já passou pelo Senado na semana passada.\n\nANA: Passou. E o relator na Câmara, deputado Mauro Benevides, decidiu manter a íntegra do parecer que veio de lá.\n\nCLARA: Peraí. Se ele não mexeu em nenhuma vírgula—\n\nANA: — o texto vai direto pra sanção?\n\nCLARA: Exatamente o que eu ia perguntar.\n\nANA: Se a Câmara aprovar sem alterações, a matéria não precisa retornar ao Senado e segue direto pra mesa da Presidência da República.\n\nCLARA: Economiza semanas de vaivém entre as duas Casas.\n\nANA: Esse é o cálculo dos articuladores do governo no Planalto.\n\nCLARA: E sobre o conteúdo das medidas?\n\nANA: Trata-se do pacote que limita o crescimento de despesas obrigatórias pra tentar cumprir a meta das contas públicas em dois mil e vinte e sete.\n\nCLARA: Durante uma transmissão ao vivo no fim de semana, Luiz Inácio Lula da Silva comentou as pressões sobre esse pacote.\n\nANA: Ele voltou a criticar o comportamento dos agentes do mercado financeiro em relação aos gastos públicos.\n\nCLARA: Falou em tom firme.\n\nANA: Usou a expressão de que o setor financeiro não vai ensinar como governar o país.\n\nCLARA: Defendeu que a proposta é um reequilíbrio orçamentário indispensável, e não um corte indiscriminado de investimentos sociais.\n\nANA: As declarações acabaram repercutindo forte nos bastidores antes da abertura dos mercados nesta segunda.\n\nCLARA: O plenário da Câmara promete debates quentes nas primeiras horas do dia.\n\nANA: A oposição promete obstruir a pauta pra tentar adiar a votação do parecer.\n\nCLARA: Veremos se a base governista vai ter quórum suficiente logo pela manhã.\n\nANA: A verificação de presenças vai ser o primeiro grande teste do dia.\n\nCLARA: Mudando de assunto no plano legislativo, a recente aprovação da PEC da Segurança Pública começou a esbarrar na realidade dos municípios.\n\nANA: Aquela proposta que autorizou a transformação das guardas municipais em polícias municipais.\n\nCLARA: Essa mesma. O texto deu poder pras prefeituras criarem suas próprias forças policiais armadas.\n\nANA: Só que o detalhe financeiro da medida tá tirando o sono dos prefeitos.\n\nCLARA: Qual é a trava?\n\nANA: O texto constitucional aprovado proíbe o uso de recursos federais ou estaduais pra custear essa nova polícia local.\n\nCLARA: Sério?\n\nANA: Toda a folha de pagamento, viaturas, armamento e treinamento precisam sair exclusivamente da arrecadação própria do município.\n\nCLARA: Poxa, aí complica.\n\nANA: O deputado Aluisio Mendes, que presidiu a comissão da proposta na Câmara, fez um alerta público sobre isso.\n\nCLARA: Ele avalia que pouquíssimas cidades brasileiras têm orçamento pra manter uma estrutura dessas.\n\nANA: Segundo o parlamentar, a imensa maioria dos municípios depende dos repasses do Fundo de Participação pra pagar contas básicas.\n\nCLARA: É aquela história: na teoria a ideia parece excelente, mas na prática a conta não fecha no orçamento da prefeitura.\n\nANA: É como se o governo autorizasse você a comprar um carro de luxo, mas proibisse o uso de crédito ou ajuda da família pra pagar a gasolina e a manutenção.\n\nCLARA: No fim das contas, a maioria vai continuar com o fusquinha.\n\nANA: Exato. A tendência é que só grandes capitais e cidades de altíssima arrecadação consigam efetivar essa mudança nos próximos anos.\n\nCLARA: E para os pequenos municípios, a guarda civil continua exatamente como é hoje.\n\nANA: Sem os recursos necessários pra virar corporação policial própria.\n\nCLARA: Enquanto isso, no Supremo Tribunal Federal, os bastidores em torno das investigações do caso Banco Master ganharam novos episódios.\n\nANA: A remessa de relatórios da Polícia Federal para a Procuradoria-Geral da República gerou desconforto entre gabinetes da corte.\n\nCLARA: Os documentos reúnem análises sobre citações e menções a nomes de integrantes do Judiciário e da política.\n\nANA: A controvérsia gira em torno de qual ministro deve assumir a relatoria definitiva desses desdobramentos.\n\nCLARA: A escolha do relator é quem define o ritmo das diligências e os pedidos de quebra de sigilo.\n\nANA: Exatamente. O presidente da corte, Edson Fachin, vem tentando alinhar os procedimentos com o procurador-geral Paulo Gonet.\n\nCLARA: O objetivo é decidir o destino das apurações antes do recesso judiciário de dezembro.\n\nANA: Existe uma pressão interna grande pra separar o que é prova concreta daquilo que é mera citação em conversas de terceiros.\n\nCLARA: Até porque citar o nome de alguém famoso num aplicativo de mensagem não prova interferência real.\n\nANA: Os peritos da PF deixaram claro em relatórios anteriores que menções isoladas nem sempre indicam envolvimento direto num esquema.\n\nCLARA: Mas o ruído político que isso gera é gigante.\n\nANA: Por isso a definição de quem vai conduzir o caso no tribunal é vista como estratégica para a estabilidade das apurações.\n\nCLARA: Falando em ruído nas redes e na política, uma entrevista no circuito de podcasts movimentou as redes no fim de semana.\n\nANA: A participação do apresentador Danilo Gentili no programa Iron Talks.\n\nCLARA: Ele expôs detalhes do fim da amizade dele com o influenciador Nando Moura.\n\nANA: A briga envolveu trocas de mensagens em grupos de WhatsApp e divergências com integrantes do MBL e do partido Missão.\n\nCLARA: Gentili contou que tentou intervir numa discussão sobre ofensas a familiares, procurando Renan Santos e Renato Battista no privado.\n\nANA: Mas aí descobriu que o bate-boca de lado a lado já vinha de longa data.\n\nCLARA: O ponto mais tenso da declaração foi quando ele citou o animador André Guedes.\n\nANA: Gentili acusou o influenciador de orientar o artista a se calar num grupo e, ao mesmo tempo, pedir boicote ao trabalho dele em outro canal.\n\nCLARA: Mexer com o ganha-pão de um profissional por causa de briga política de internet ultrapassa qualquer linha de maturidade.\n\nANA: É o desentendimento pessoal transbordando pro campo do trabalho.\n\nCLARA: E mostra como os bastidores desses grupos de influenciadores de direita andam trincados.\n\nANA: Até o momento não houve uma resposta formal de Nando Moura sobre as acusações específicas feitas no programa.\n\nCLARA: O xadrez das redes sociais continua rendendo desdobramentos na cena política.\n\nANA: Notícia na internet voa rápido, mas o impacto no mundo real é bem concreto.\n---\nCLARA: Deixando de lado a política nacional, o cenário internacional viveu um desfecho bem tenso nas últimas horas.\n\nANA: A cúpula do clima da ONU lá na Turquia acabou oficialmente sem acordo nenhum.\n\nCLARA: Nem um texto final aprovado?\n\nANA: Nenhuma vírgula.\n\nCLARA: Caramba.\n\nANA: Foi o primeiro fracasso desse nível desde a reunião de Copenhague em dois mil e nove.\n\nCLARA: A gente comentou na sexta que a conversa tava travada por causa do petróleo.\n\nANA: Pois é. Só que essa queda de braço virou um impasse definitivo no domingo.\n\nCLARA: O grupo de países produtores de combustíveis fósseis fincou o pé.\n\nANA: Arábia Saudita e Rússia lideraram a resistência contra colocar o término do uso de petróleo e gás no papel.\n\nCLARA: Chegaram a ameaçar veto?\n\nANA: Ameaçaram vetar a proposta inteira se essa exigência entrasse na declaração.\n\nCLARA: Aí a União Europeia e os países insulares se recusaram a assinar uma minuta esvaziada.\n\nANA: A embaixadora brasileira Liliam Chagas fez um discurso bem duro no encerramento da plenária.\n\nCLARA: Ela criticou a falta de ambição e o desrespeito com a ciência climática.\n\nANA: Destacou que o rascunho nem sequer trouxe o mapa de transição que o Brasil defendeu na COP30 em Belém.\n\nCLARA: Poxa, que triste.\n\nANA: A frustração foi tão grande que várias delega—\n\nCLARA: — abandonaram o salão?\n\nANA: Exatamente. Diversos diplomatas levantaram e deixaram o recinto enquanto a liderança do evento falava.\n\nCLARA: O co-presidente australiano do encontro, Chris Bowen, deu entrevista dizendo que passou três noites sem dormir tentando negociar.\n\nANA: E reconheceu que o resultado foi profundamente decepcionante.\n\nCLARA: Já o co-presidente turco, Murat Kurum, simplesmente deu os trabalhos por encerrados sem propor novo texto.\n\nANA: O secretário de mudanças climáticas da ONU, Simon Stiell, desabafou dizendo que o planeta não pode se dar ao luxo de repetir esse fiasco.\n\nCLARA: É aquela contradição. O clima extremo piora no mundo real enquanto as reuniões travam em disputa de palavras.\n\nANA: Exato. A fatura da inação vai ficando cada vez mais pesada.\n\nCLARA: Enquanto as diplomacias travavam na Turquia, o descontentamento popular tomou as ruas de Lisboa no fim de semana.\n\nANA: Milhares de portugueses marcharam debaixo de chuva forte pela capital.\n\nCLARA: Reclamando de quê?\n\nANA: Crise imobiliária severa, salários defasados e aumento no custo de vida.\n\nCLARA: O protesto foi convocado pela CGTP, a maior federação sindical de Portugal.\n\nANA: Os trabalhadores alegam que a inflação dos últimos anos corroeu os ganhos e que os aluguéis viraram um pesadelo.\n\nCLARA: A situação imobiliária lá tá bem complicada.\n\nANA: O turismo acelerado e a conversão de prédios em aluguel de temporada empurraram a população local pra longe do centro.\n\nCLARA: Aí a conta do supermercado e da moradia não fecha no final do mês.\n\nANA: Exatamente. Os sindicatos cobram reajuste real nas aposentadorias e controle rígido no preço dos imóveis.\n\nCLARA: Enfrontar tempestade na rua indica desespero.\n\nANA: Quando moradia vira artigo inalcançável, a pressão popular explode.\n\nCLARA: Mudando de região, a guerra no leste europeu voltou a atingir civis na madrugada de domingo.\n\nANA: Um ataque aéreo russo atingiu um prédio residencial em Dymer.\n\nCLARA: Fica perto de Kiev?\n\nANA: A poucos quilômetros ao norte da capital ucraniana.\n\nCLARA: O impacto destruiu o edifício de cinco andares.\n\nANA: Duas pessoas morreram e quatro ficaram feridas na explosão.\n\nCLARA: Meu Deus.\n\nANA: Equipes de resgate conseguiram retirar nove moradores dos escombros, incluindo uma criança.\n\nCLARA: Que tragédia.\n\nANA: Os bombeiros trabalharam a manhã toda pra apagar as chamas no prédio.\n\nCLARA: É mais um episódio doloroso cobrando vidas de civis que não têm relação com o combate.\n\nANA: Trágico demais.\n\nCLARA: E na América do Sul, o clima extremo provocou emergência grave em um santuário ambiental famoso.\n\nANA: O arquipélago de Galápagos, no Equador.\n\nCLARA: Chuvas torrenciais ligadas ao El Niño causaram inundações pesadas nas ilhas.\n\nANA: Mais de sete mil pessoas foram atingidas em Puerto Ayora, na ilha de Santa Cruz.\n\nCLARA: Tem morador usando bote e andando com água no peito pra resgatar os móveis.\n\nANA: É um local insular sem drenagem planejada pra volumes tão gigantescos de água.\n\nCLARA: Ninguém espera enchente desse tamanho numa rocha vulcânica.\n\nANA: Pois é. As autoridades decretaram emergência pra tentar enviar mantimentos e assistência médica rápida.\n\nCLARA: Ninguém tá a salvo.\n\n---\n\nCLARA: Passando agora pro terreno econômico, um estudo da Empresa de Pesquisa Energética revelou dados marcantes sobre combustíveis.\n\nANA: O levantamento analisou a evolução dos tributos sobre gasolina, diesel e gás de cozinha de dois mil e dois até dois mil e vinte e seis.\n\nCLARA: E a disparada do ICMS do diesel chamou atenção.\n\nANA: O imposto estadual cobrado sobre o litro do diesel B subiu mais de setecentos e trinta por cento no período.\n\nCLARA: Peraí, quanto?\n\nANA: Setecentos e trinta e cinco vírgula sete por cento de aumento.\n\nCLARA: Caramba!\n\nANA: Enquanto a inflação acumulada pelo IPCA nesse mesmo intervalo ficou em trezentos e vinte e um por cento.\n\nCLARA: Quer dizer que o imposto estadual subiu mais do dobro da inflação oficial?\n\nANA: Exatamente. Saiu de catorze centavos por litro lá em dois mil e dois para um real e dezessete agora em dois mil e vinte e seis.\n\nCLARA: E a tributação federal?\n\nANA: A soma de PIS, Cofins e Cide subiu bem menos, acompanhando perto de um terço da inflação no mesmo período.\n\nCLARA: Essa diferença vem daquele modelo antigo em que a alíquota estadual acompanhava a alta do preço na bomba.\n\nANA: E o estudo lembra que o Confaz já aprovou novos aumentos pras alíquotas em fevereiro de dois mil e vinte e sete.\n\nCLARA: O imposto do diesel vai subir quanto?\n\nANA: Subirá onze vírgula um por cento, atingindo um real e trinta por litro.\n\nCLARA: E a gasolina?\n\nANA: Terá alta de quatro vírgula cinco por cento, indo para um real e sessenta e quatro.\n\nCLARA: Como o transporte rodoviário movimenta os mantimentos no Brasil, essa taxa extra no diesel rebate direto nas feiras e supermercados.\n\nANA: Exatamente.\n\nCLARA: Olhando pro agronegócio e pra energia, tem uma tendência curiosa ganhando espaço em fazendas solares.\n\nANA: O avanço do agrivoltaico.\n\nCLARA: A criação de ovelhas pastando embaixo das placas solares.\n\nANA: Já representa uma em cada dez usinas solares operando nos Estados Unidos.\n\nCLARA: Qual é o benefício disso?\n\nANA: Em vez de gastar recursos contratando tratores e maquinário a gasolina pra cortar a vegetação—\n\nCLARA: — as ovelhas fazem a poda?\n\nANA: Exato. Os animais mantêm o mato curto, evitam sombra nos painéis e ainda ganham abrigo contra o sol forte.\n\nCLARA: Que sacada genial.\n\nANA: O produtor ganha alugando o rebanho, a empresa corta despesa operacional e o solo fica adubado sem agrotóxico.\n\nCLARA: Perfeito.\n\nANA: O modelo também tá se expandindo com força na província de Guizhou, na China.\n\nCLARA: Solução inteligente e sustentável.\n\nANA: No mercado imobiliário internacional, a Cidade do México discute uma regra rigorosa contra a proliferação de microapartamentos.\n\nCLARA: Aqueles estúdios de quinze metros?\n\nANA: Esses mesmos. Uma proposta no Legislativo quer proibir a construção de moradias sociais com área menor que sessenta metros quadrados.\n\nCLARA: Sessenta metros inteiros?\n\nANA: É o limite mínimo proposto no texto.\n\nCLARA: Caramba, isso é quase o triplo do tamanho dos estúdios que vendem por aí.\n\nANA: A autora do projeto argumenta que unidades hipercompactas inviabilizam a convivência saudável de uma família.\n\nCLARA: Dificultam o estudo das crianças e o trabalho remoto dos adultos.\n\nANA: Exatamente. A medida busca frear a especulação que fatia terrenos em cubículos inflacionados pro trabalhador.\n\nCLARA: Faz todo sentido.\n\nANA: São Paulo e Rio viraram polos desse modelo nos últimos anos.\n\nCLARA: Moradia digna exige espaço mínimo.\n\nANA: Falando em comércio global e tecnologia, o governo americano abriu apurações sobre a venda de chips avançados.\n\nCLARA: Envolvendo os semicondutores de inteligência artificial da Nvidia?\n\nANA: Exato. O Departamento de Comércio dos Estados Unidos quer entender como esses chips chegaram ao mercado chinês a despeito das restrições de exportação.\n\nCLARA: Peraí, havia uma proibição expressa de venda desse modelo específico pra lá.\n\nANA: Havia. O secretário de Comércio deu entrevista afirmando que estão investigando intermediários e rotas alternativas de suprimento.\n\nCLARA: É tenso.\n\nANA: É o coração do mercado de semicondutores sob vigilância máxima.\n\nCLARA: E no câmbio doméstico, como fecharam as moedas no fim de semana?\n\nANA: O dólar engatou a sexta alta consecutiva, encerrando cotado a cinco reais e noventa e três centavos.\n\nCLARA: Mesmo com intervenção do Banco Central?\n\nANA: Mesmo após o BC vender um bilhão de dólares no mercado à vista pra tentar conter a pressão.\n\nCLARA: A cautela dos investidores tá refletindo a expectativa pelos novos indicadores da semana.\n\nANA: Sim. A agenda traz a divulgação da prévia da inflação oficial, o IPCA-quinze de novembro.\n\nCLARA: Além do feriado de Ação de Graças nos Estados Unidos na quinta-feira.\n\nANA: Que costuma esvaziar o volume de negócios nas bolsas globais na segunda metade da semana.\n\nCLARA: Pra fechar, o Serviço Geológico do Brasil divulgou os resultados da quinta edição do seu Balanço Social.\n\nANA: É o relatório que calcula o retorno pra sociedade de cada real investido na instituição pública.\n\nCLARA: E o rendimento foi altíssimo.\n\nANA: Para cada um real aplicado em dois mil e vinte e cinco, o retorno social estimado foi de catorze reais e quarenta e sete centavos.\n\nCLARA: Catorze pra um?\n\nANA: Esse ganho social corresponde a mais de dez bilhões de reais em benefícios econômicos e ambientais gerados pro país.\n\nCLARA: O que a equipe deles faz na prática?\n\nANA: Mapeamento de áreas com risco de desabamento, pesquisas sobre aquíferos de água doce e identificação de recursos minerais.\n\nCLARA: Faz sentido demais.\n\nANA: É o investimento técnico e silencioso que fortalece a segurança do país.\n\nCLARA: Excelente ver recurso público gerando esse retorno indiscutível pra população.\n---\nANA: Com certeza. E essa injeção de ânimo na economia combina muito com o mercado de trabalho neste fim de ano.\n\nCLARA: Totalmente. Aliás, a regulamentação do fim da escala seis por um teve passos decisivos nas últimas horas.\n\nANA: O governo federal assinou o decreto que estabelece as regras oficiais de aplicação da nova jornada.\n\nCLARA: Isso veio logo depois que o Congresso aprovou a mudança e o Supremo organizou a transição.\n\nANA: Exatamente. A regra definiu etapas bem desenhadas para as empresas se adaptarem sem sobressaltos.\n\nCLARA: A partir de dezesseis de dezembro agora, o limite máximo de trabalho cai de quarenta e quatro para quarenta e duas horas por semana.\n\nANA: E passa a valer o direito a dois dias de descanso semanal remunerado.\n\nCLARA: A transição vai ser—\n\nANA: —em duas etapas graduais.\n\nCLARA: A jornada definitiva de quarenta horas entra em vigor só em dezesseis de dezembro de dois mil e vinte e sete.\n\nANA: Havia uma preocupação grande entre os comerciantes e industriais sobre o que aconteceria se a negociação coletiva não terminasse a tempo.\n\nCLARA: O pavor do setor era a jornada despencar direto pra quarenta horas já no mês que vem.\n\nANA: Mas o Supremo concedeu liminar esclarecendo que a metodologia do Congresso é soberana.\n\nCLARA: Se a negociação travar—\n\nANA: —não tem salto brusco.\n\nCLARA: A exigência das quarenta e duas horas vai ser mantida durante todo o ano que vem.\n\nANA: Perfeito. Another dúvida era como distribuir essas quarenta e duas horas ao longo de cinco dias de trabalho.\n\nCLARA: Dividindo por cinco, a conta dá exatamente oito horas e vinte e quatro minutos por dia.\n\nANA: As empresas queriam saber se esses vinte e quatro minutos a mais virariam hora extra paga com adicional.\n\nCLARA: E o que ficou decidido?\n\nANA: A Justiça autorizou que esses minutos diários sejam computados na carga regular da transição, sem custo extra de adicional.\n\nCLARA: Hum, entendi.\n\nANA: Isso tira uma insegurança jurídica enorme da cabeça dos empregadores.\n\nCLARA: Sem dúvida.\n\nANA: O governo calcula que quase quinze milhões de trabalhadores que faziam a escala seis por um mudam de rotina agora.\n\nCLARA: E mais de vinte e um milhões de pessoas que já trabalhavam cinco dias ganham a redução gradativa da jornada.\n\nANA: Mudança histórica.\n\nCLARA: E pra completar o cenário trabalhista de fim de ano, o dinheiro no bolso da população começou a girar forte.\n\nANA: A primeira parcela do décimo terceiro salário começou a ser depositada em todo o país.\n\nCLARA: São quase cem milhões de brasileiros recebendo essa primeira fração agora em novembro.\n\nANA: O estudo do setor calcula que o benefício vai injetar quatrocentos bilhões de reais na economia até dezembro.\n\nCLARA: O dinheiro do décimo terceiro—\n\nANA: —já irrigou o comércio.\n\nCLARA: Muita gente usa pra pagar dívida antiga, mas o comércio sente o impacto direto nas vendas.\n\nANA: Exato. Tanto que a estimativa é de quinhentas e trinta mil vagas temporárias abertas neste fim de ano.\n\nCLARA: Um crescimento de um vírgula cinco por cento em relação ao mesmo período de dois mil e vinte e cinco.\n\nANA: É o varejo se preparando pra atender a correria das compras de Natal.\n\nCLARA: Renda extra que chega em boa hora pras famílias.\n\nANA: Chega mesmo. Só que o mercado de trabalho ainda carrega abismos sociais pesados.\n\nCLARA: O IBGE soltou dados impactantes sobre as diferenças de rendimento no país.\n\nANA: Os números mostram que trabalhadores negros ganham, em média, pouco mais da metade da remuneração em relação a brancos.\n\nCLARA: Uma discrepância enorme.\n\nANA: E a informalidade é ainda mais cruel quando se olha pras mulheres pretas ou pardas ocupadas.\n\nCLARA: Quase quarenta e seis por cento delas atuam sem registro em carteira ou garantia trabalhista.\n\nANA: É quase metade de um grupo imenso sem proteção previdenciária nenhuma.\n\nCLARA: Mostra que gerar vaga é vital, mas combater a desigualdade salarial e a falta de registro é urgente.\n\nANA: Falou tudo.\n\n---\n\nCLARA: Saindo das carteiras assinadas pro gramado, a reta final do Campeonato Brasileiro tá um caldeirão.\n\nANA: O Santos encerrou a preparação pra pegar o Grêmio nesta segunda-feira à noite.\n\nCLARA: O jogo vai ser no Morumbis, né?\n\nANA: Isso, mando do Peixe na capital paulista pela trigésima sexta rodada do Brasileirão.\n\nCLARA: O técnico Cuca recebeu de volta o pessoal que tava servindo as seleções.\n\nANA: Gabriel Bontempo e Miguelito se reapresentaram após a data FIFA.\n\nCLARA: Bontempo sentiu dores no quadril no treino da seleção brasileira, mas já tá recuperado.\n\nANA: Treinou sem limitação e deve sair jogando no time titular.\n\nCLARA: E com a suspensão no meio-campo, quem entra?\n\nANA: O técnico testou o recuo do meia Arthur Melo pra jogar de primeiro volante.\n\nCLARA: Arthur Melo organizando o jogo mais perto da zaga.\n\nANA: Exatamente. E a linha de frente vem pesada com Philippe Coutinho, Cebolinha, Neymar Jr e Gabriel Barbosa.\n\nCLARA: Ataque de peso.\n\nANA: Mas a lista de desfalques na defesa continua preocupando, com Gabriel Brazão e Lucas Veríssimo fora.\n\nCLARA: O Peixe tá secando os adversários pra garantir a vaga na Libertadores do ano que vem.\n\nANA: E nessa briga pelo topo da tabela, teve visitante internacional ilustre acompanhando o futebol brasileiro.\n\nCLARA: Quem desembarcou por aqui?\n\nANA: O técnico Pep Guardiola esteve em Salvador a convite do Bahia e do Grupo City.\n\nCLARA: Sério?\n\nANA: Ficou lá na sexta e no sábado.\n\nCLARA: O treinador do Manchester City—\n\nANA: —curtiu o samba baiano.\n\nCLARA: Caramba, ele aproveitou a viagem.\n\nANA: Visitou o centro de treinamento do Bahia, recebeu camisa do Rogério Ceni e esteve na estreia de um documentário sobre o clube.\n\nCLARA: E encontrou personalidades?\n\nANA: Esteve com o cantor Gilberto Gil, foi numa roda de samba no Pelourinho e até arriscou tocar pandeiro.\n\nCLARA: Que momento.\n\nANA: Só que no estádio o clima não foi de festa.\n\nCLARA: O que rolou na Fonte Nova?\n\nANA: Guardiola assistiu das tribunas à derrota do Bahia por um a zero pro Coritiba.\n\nCLARA: Que balde de água fria.\n\nANA: Gol no segundo tempo e ainda com expulsão do volante Acevedo do Bahia.\n\nCLARA: Torcida baiana sofreu com o treinador espanhol olhando.\n\nANA: O Bahia parou nos cinquenta e quatro pontos na sexta colocação da tabela.\n\nCLARA: A exata posição que o Santos tá tentando abocanhar nessa reta final.\n\nANA: Pois é. O tropeço esquentou de vez a briga pelas vagas da pré-Libertadores.\n\n---\n\nANA: Olhando agora pras notícias da nossa região, Rio Claro tem decisões políticas e serviços importantes esta semana.\n\nCLARA: A Câmara Municipal se reúne nesta segunda-feira pra uma votação decisiva.\n\nANA: Votação da eleição da Mesa Diretora pro biênio de dois mil e vinte e sete e dois mil e vinte e oito.\n\nCLARA: Na eleição da Mesa—\n\nANA: —a proporcionalidade partidária conta.\n\nCLARA: Vão escolher presidente, vice, além de primeiro e segundo secretários.\n\nANA: É uma articulação que vinha movimentando os bastidores dos partidos há vários meses na cidade.\n\nCLARA: Vamos ver como as bancadas vão se posicionar durante a sessão de segunda.\n\nANA: E no setor de atendimento ao cidadão, tem facilidade pra quem precisa de ajuda do Procon.\n\nCLARA: A van itinerante do órgão estadual vai prestar atendimento gratuito em Rio Claro ao longo da semana.\n\nANA: O atendimento móvel vai funcionar de segunda a sexta-feira, das nove da manhã às três da tarde.\n\nCLARA: E o atendimento da van—\n\nANA: —vai direto pros bairros.\n\nCLARA: Na segunda e na terça-feira, a van fica estacionada na Rua M-dezessete, no Cervezão.\n\nANA: Depois o atendimento segue pra Estrada dos Costas e pelo Jardim Público.\n\nCLARA: Excelente opção.\n\nANA: Desafoga a unidade fixa e ajuda quem mora em bairros mais afastados.\n\nCLARA: Olhando pro comércio e pra comunidade, Rio Claro já começou a se preparar pro clima natalino.\n\nANA: A Associação Comercial e Industrial da cidade lançou a campanha Natal Azul.\n\nCLARA: Uma iniciativa pra movimentar as lojas locais e incentivar as compras nas ruas da cidade.\n\nANA: O presidente da entidade, Nilson Nicoletti, destacou que valorizar o comércio da terra fortalece os empregos locais.\n\nCLARA: O comércio de rua ganha vida com iluminação especial e programação cultural nos fins de ano.\n\nANA: E incentiva os moradores a prestigiarem os lojistas de Rio Claro antes de buscar opções fora.\n\nCLARA: É a cidade fortalecendo sua própria economia e unindo a comunidade pra receber dois mil e vinte e sete.\n---\nANA: E por falar em futuro, a domingueira de hoje tá movimentada pros estudantes paulistas.\n\nCLARA: Hoje é dia de Vestibular da Unesp.\n\nANA: Mais de sessenta e cinco mil inscritos fazem a primeira fase nesta tarde de domingo em vinte e quatro cidades.\n\nCLARA: Haja coração.\n\nANA: Estão disputando cinco mil oitocentas e cinquenta vagas em mais de cem cursos de graduação.\n\nCLARA: A concorrência tá feroz.\n\nANA: E o funil é apertado. Os portões fecharam ao meio-dia e meio e a prova tem duração de cinco horas.\n\nCLARA: Cinco horas sentado na mesma cadeira encarando noventa questões de múltipla escolha.\n\nANA: Uma maratona física e mental.\n\nCLARA: A prova de hoje vai exigir—\n\nANA: —massa cinzenta e foco total.\n\nCLARA: Com certeza. É o tipo de dia em que o candidato tem que controlar o relógio e a ansiedade ao mesmo tempo.\n\nANA: E pra completar o fim de semana dos vestibulandos, a Fuvest soltou a lista de convocados pra segunda fase da USP.\n\nCLARA: Mais uma etapa superada.\n\nANA: São trinta e um mil seiscentos e oitenta e dois candidatos chamados pra disputar oito mil setecentas e quarenta e sete vagas.\n\nCLARA: As provas da segunda fase da USP já ficam pro começo de dezembro, dias seis e sete.\n\nANA: O ritmo não para.\n\nCLARA: É aquela reta final onde o estudante precisa manter o pique sem surtar.\n\nANA: E o curioso é que enquanto os vestibulandos sofrem com a matemática das provas, teve novidade bombástica na própria ciência.\n\nCLARA: Daquelas que sacodem os alicerces.\n\nANA: Um pesquisador da empresa de inteligência artificial Anthropic afirmou ter resolvido um dos maiores mistérios da matemática.\n\nCLARA: Sério mesmo?\n\nANA: Levent Alpoge publicou um documento afirmando que conseguiu demonstrar a famosa Hipótese de Riemann.\n\nCLARA: Peraí, essa hipótese não tava aberta há mais de um século?\n\nANA: Há cento e sessenta anos.\n\nCLARA: Caramba.\n\nANA: Esse enigma estuda a distribuição dos números primos e é considerado um dos problemas do milênio pela comunidade científica.\n\nCLARA: Pra quem não é da área, resolver isso é equivalente a achar a chave-mestra de um cadeado que os melhores cérebros do mundo tentam abrir desde o século dezenove.\n\nANA: Exato. E o detalhe que chamou a atenção do mundo todo foi a ferramenta usada.\n\nCLARA: Ele usou inteligência artificial?\n\nANA: Ele afirma que construiu a demonstração de quatro páginas trabalhando junto com o assistente Claude.\n\nCLARA: Que virada de chave.\n\nANA: O meio acadêmico recebeu a notícia com cautela e agora os matemáticos vão revisar linha por linha do documento pra validar se a conta fecha de verdade.\n\nCLARA: Se a prova for confirmada—\n\nANA: —a história da matemática muda.\n\nCLARA: Vira um marco divisor entre o cálculo humano tradicional e a era do raciocínio colaborativo com algoritmos.\n\nANA: Sem dúvida.\n\nCLARA: E mudando da matemática avançada pra saúde pública, tem estudo novo acendendo sinal de atenção na medicina.\n\nANA: Pesquisadores estão investigando uma possível associação entre canetas emagrecedoras e uma condição rara no olho.\n\nCLARA: Aquele tipo de remédio pra perda de peso e diabetes que virou febre no mundo todo?\n\nANA: Esses mesmos, à base de semaglutida.\n\nCLARA: E qual é a suspeita dos cientistas?\n\nANA: Os médicos notaram relatos de uma neuropatia óptica isquêmica anterior não arterítica.\n\nCLARA: Nome gigante.\n\nANA: Basicamente é uma redução severa do fluxo sanguíneo pro nervo óptico, o que pode causar perda repentina de visão.\n\nCLARA: Uma interrupção de irrigação.\n\nANA: É como se dobrasse a mangueira de jardim que leva o sinal de imagem da retina até o cérebro.\n\nCLARA: Que perigo.\n\nANA: Mas os especialistas fazem questão de reforçar que o risco estatístico continua considerado muito baixo.\n\nCLARA: Importante deixar claro.\n\nANA: A recomendação atual é que ninguém interrompa o tratamento por conta própria, mas informe imediatamente o médico se sentir qualquer alteração visual.\n\nCLARA: Prudência em primeiro lugar. Medicamento de uso contínuo exige acompanhamento próximo sempre.\n\n---\n\nANA: E mergulhando agora no nosso bloco de fé e arqueologia, tem achado impressionante vindo do solo egípcio.\n\nCLARA: No Delta do Nilo?\n\nANA: No vilarejo de Behbeit al-Higara. Um morador local encontrou um bloco de pedra trabalhado na propriedade dele e chamou as autoridades.\n\nCLARA: Ele desconfiou do achado.\n\nANA: Chamou o Conselho Supremo de Antiguidades pra inspecionar. E a equipe técnica tomou um susto.\n\nCLARA: O que era?\n\nANA: Era um bloco de granito rosa, um material extremamente nobre e raro no antigo Egito.\n\nCLARA: Granito rosa trazido de longe.\n\nANA: As escavações de resgate continuaram na área e revelaram algo ainda maior: os restos de duas estátuas colossais.\n\nCLARA: Gigantes de pedra.\n\nANA: Uma das peças é uma cabeça monumental de cerca de um metro e meio de altura, representando o faraó Ramsés Segundo.\n\nCLARA: Um metro e meio só a cabeça?\n\nANA: Isso. Ele aparece usando a coroa dupla, que simbolizava a unificação do Alto e do Baixo Egito.\n\nCLARA: Os historiadores estimam que a estátua inteira devia ter uns oito metros e meio de altura quando tava em pé.\n\nANA: Um verdadeiro colosso na entrada de um antigo complexo.\n\nCLARA: E a outra peça?\n\nANA: A segunda peça mede quase dois metros e meio, também muito bem preservada. E o bloco de granito traz inscrições com títulos reais como \"Filho de Rá\".\n\nCLARA: É incrível pensar que a história bíblica e o período desse faraó continuam emergindo debaixo do quintal das pessoas.\n\nANA: A arqueologia não cansa de surpreender.\n\nCLARA: E saindo das pedras antigas pra dinâmica religiosa no Brasil de hoje, os dados do Censo trouxeram uma virada social histórica.\n\nANA: Um movimento demográfico fascinante.\n\nCLARA: Pela primeira vez no país, o grupo de evangélicos chamados de \"não determinados\" superou o número de pentecostais tradicionais.\n\nANA: É uma transformação silenciosa.\n\nCLARA: O número de fiéis que se declaram evangélicos, mas não se vinculam a nenhuma igreja específica—\n\nANA: —virou maioria nesse segmento.\n\nCLARA: Exatamente. Eles não se identificam como assembleianos, batistas ou de qualquer denominação institucionalizada.\n\nCLARA: O fiel mantém a fé e a leitura bíblica evangélica—\n\nANA: —mas sem carteirinha de membro.\n\nCLARA: É como se o vínculo com a instituição física perdesse peso pra uma experiência de fé individualizada e descentralizada.\n\nANA: Os sociólogos apontam que isso reflete uma mudança profunda no comportamento da sociedade brasileira, que consome conteúdo religioso na internet e em pequenos grupos.\n\nCLARA: Menos estrutura rígida, mais autonomia pessoal na prática da fé.\n\nANA: Um fenômeno que redefine a atuação das próprias comunidades religiosas nas cidades.\n\nCLARA: E voltando o olhar pra terra onde a fé cristã nasceu, historiadores conseguiram um feito emocionante em Belém.\n\nANA: Uma reconstrução sonora fantástica.\n\nCLARA: Pesquisadores e restauradores conseguiram fazer soar novamente os tubos do antigo Órgão de Belém.\n\nANA: Aquele instrumento medieval?\n\nANA: Ele foi fabricado no século doze e ficou soterrado por séculos perto da Igreja da Natividade.\n\nCLARA: Fiquei curiosa.\n\nANA: Os especialistas examinaram o liga de metal dos tubos originais salvos pelas escavações e recriaram a mecânica de ar do instrumento.\n\nCLARA: Ouvir a mesma sonoridade que os peregrinos ouviam na Idade Média.\n\nANA: Uma verdadeira viagem no tempo em formato de música sacra.\n\nCLARA: A arte e a fé preservadas pelo cuidado da pesquisa histórica.\n---\nANA: Mudando de assunto, o dólar comercial deu um salto nas últimas horas e bateu cinco reais e setenta e oito centavos.\nCLARA: O valor mais alto em mais de um ano.\nANA: Analistas apontam que a desconfiança com as contas públicas e o cenário externo empurram a moeda pra cima.\nCLARA: Pesado.\nANA: Quem tá pensando em viajar ou comprar importado sentiu a pancada no bolso.\nCLARA: Nem me fale.\nANA: E no mercado de trabalho, a expectativa é de quinhentas e trinta mil vagas temporárias abertas neste fim de ano.\nCLARA: Um respiro importante.\nANA: As contratações de trabalhadores devem crescer um vírgula cinco por cento em relação a dois mil e vinte e cinco, puxadas—\nCLARA: —pelo comércio.\nANA: Exatamente. As lojas reforçam o time pra dar conta do movimento de vendas de Natal.\nCLARA: Ajuda muita gente.\nANA: Em Rio Claro, a festa comunitária já tem seus representantes oficiais definidos pro ano que vem.\nCLARA: Escolheram a Corte Momesca?\nANA: Elegeram na noite de sexta-feira, no Grupo Ginástico, a nova Corte Momesca do Carnaval de dois mil e vinte e sete.\nCLARA: A folia de Rio Claro tá garantida.\nANA: Teve também visita ilustre e inusitada no futebol brasileiro neste fim de semana.\nCLARA: Quem apareceu?\nANA: Pep Guardiola desembarcou em Salvador, curtiu um samba com Gilberto Gil e ainda foi ao estádio assistir ao jogo do Bahia.\nCLARA: Que rolê aleatório.\nANA: O técnico aproveitou a folga pra conhecer a cultura baiana de perto.\nCLARA: E sentiu o clima da torcida tricolor.\nANA: Na ciência, pesquisadores testaram um pente experimental que estimulou o crescimento de cabelo em ratos.\nCLARA: Com estímulo elétrico?\nANA: O dispositivo combina pequenas cargas elétricas com moléculas terapêuticas e alcançou quase noventa e oito por cento de recrescimento.\nCLARA: Os calvos comemoram.\nANA: Calma que ainda não foi testado em seres humanos.\nCLARA: Ah, poxa.\nANA: E nas decisões do Judiciário, o Conselho Nacional de Justiça apresentou uma proposta de regra geral pra gestão de precatórios.\nCLARA: Mexeram no parcelamento?\nANA: O texto padroniza normas de parcelamento e correção monetária dessas dívidas públicas, e vai ser votado em breve no conselho.\nCLARA: Organização necessária.\nANA: E no cenário internacional, mais de cinquenta fiéis foram parar no hospital após um vazamento de gás numa igreja na Alemanha.\nCLARA: Nossa, durante a missa?\nANA: Isso. A suspeita é que a falha no dispositivo de aquecimento causou intoxicação por monóxido de carbono no sul do país.\nCLARA: Que perigo.\nANA: Felizmente todos receberam atendimento médico rápido e o local foi evacuado a tempo.\n---\nANA: A gente mencionou essa questão dos precatórios agora há pouco, e muita gente ouve esse termo no noticiário mas fica sem entender o mecanismo por trás.\nCLARA: É aquela palavra jurídica que assusta quem escuta de fora.\nANA: Como é que você explica o que é um precatório sem entrar num linguajar técnico complicado?\nCLARA: Imagina que você processou o Estado porque ele te cobrou um imposto indevido ou deixou de pagar um benefício que era seu por direito.\nANA: Tá.\nCLARA: Você ganha a ação na Justiça de forma definitiva, sem direito a mais—\nANA: —nenhum recurso.\nCLARA: Isso. O juiz determina a ordem de pagamento contra o cofre público.\nANA: Só que o governo não paga no balcão imediatamente.\nCLARA: Exato. O poder público não tira a carteira da bolsa pra entregar o valor na hora.\nANA: Ele emite um documento.\nCLARA: Ele te entrega um título oficial, que é o precatório. É como uma senha de fila reconhecendo aquela dívida pra entrar no orçamento do ano seguinte.\nANA: Uma promessa formal de pagamento numa fila organizada por lei.\nCLARA: Perfeito. É a garantia judicial de que você tem aquele dinheiro a receber, mas precisa aguardar a liberação das verbas orçamentárias na data certa.\nANA: E se o valor da dívida for pequeno?\nCLARA: Se for um valor menor, entra numa categoria mais rápida que fura a fila tradicional do orçamento.\nANA: Ficou super claro.\n---\nANA: Da cotação do dólar até os bastidores da ciência e as novidades na nossa região, a edição de hoje mostrou que este domingo foi movimentado.\nCLARA: Um resumo completo pra começar a semana muito bem informado.\nANA: Amanhã cedinho a gente tá de volta com a cobertura completa de tudo o que acontecer no Brasil e no mundo.\nCLARA: Até lá, um ótimo descanso e boa semana pra todos nós.",
-   "manchete": "Bolsonaro está clinicamente estável e segue em UTI, diz boletim médico",
-   "audio_ok": true,
-   "apresentadores": [
-    "Clara",
-    "Ana"
-   ]
-  },
-  {
    "data": "2026-11-23",
    "gerado_em": "2026-11-23T21:18:30-03:00",
    "noticias": [
@@ -2206,6 +2125,619 @@
    "apresentadores": [
     "Ana",
     "Clara"
+   ]
+  },
+  {
+   "data": "2026-11-30",
+   "gerado_em": "2026-11-30T20:06:55-03:00",
+   "noticias": [
+    {
+     "titulo": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas"
+    },
+    {
+     "titulo": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
+     "link": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil"
+    },
+    {
+     "titulo": "Eunício Oliveira: (1952-2026)",
+     "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026"
+    },
+    {
+     "titulo": "Em 14 anos à frente do governo de SP, Alckmin lidou facções criminosas; homicídios caíram no período",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/30/no-governo-de-sp-por-14-anos-alckmin-combateu-acoes-de-faccoes-criminosas-e-reduziu-indices-de-homicidios-no-estado.ghtml"
+    },
+    {
+     "titulo": "ADRs brasileiras sobem em Nova York e Ibovespa também avança",
+     "link": "https://www.poder360.com.br/poder-economia/adrs-brasileiras-sobem-em-nova-york-mesmo-e-ibovespa-tambem-avanca/"
+    },
+    {
+     "titulo": "Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml"
+    },
+    {
+     "titulo": "Fachin diz que STF decide ainda neste ano sobre relatoria do caso Master",
+     "link": "https://www.jota.info/stf/do-supremo/fachin-diz-que-stf-decide-ainda-neste-ano-sobre-relatoria-do-caso-master"
+    },
+    {
+     "titulo": "Renan Santos admite erros na campanha e abandona discurso “Prendeu, Matou” para defender diálogo político",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnpxdS0zdTUwQjFYZUVBemh2YmttRmhtMUk1STJmUS12eUJEeXZPbFFrRUpZdF9pVmZRTjlKcEs2Uy1xY1VKX2hkLTZlNkU4Zi15N3JlLXNuNFNlQXk0Uy1aaTNaOHhCVGR1akppVHUyZEVPbGJBSndFdFVoTWdKeGtNRmpfd1czWlFCZGJyeno1aTZsR1BLaTd3VEdVa25mWFl1Y0xVbW5SRWp6dnFLUjhZWmFMUHR0YlJnU0ZmOEQ1cnZ2MUJvbXF1b1AtQQ?oc=5"
+    },
+    {
+     "titulo": "Em evento do MBL, Renan Santos diz que “Prendeu, Matou” ficou no passado",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSF9Dd0JzYlQ5NnZtZm84TFFLV0tsV0JTTkRGQnNnazdWS0ZUVkp1T04ydUtjRkxOTFNlWVk3QVVqZVRXWjUzQkZxM1d3VG1ONEIxTEJJQm42U2dkY3Q5ekpVX1ZhVGxRM3lqVGQ2REl0VE9WTmgxTjE1Wl9MdmNsU3N3SW4zRnc2OFZHWWpneG1HSUxNaEpDNFBPQ1JqeDNKTllCdHJITE9QMnJsUUlmWEVoRVYzMUoxeXc?oc=5"
+    },
+    {
+     "titulo": "Equipe de Pelotas vence Série Ouro de torneio promovido pelo Grêmio",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd3oxSkw2eGc1TnZmRExjMFk0aGpMTzFoREJrQmVTVlpfbTlYUm5TZ25vd05LY2VjcEZQeDZsTVk4SjQ2U053WVAwUDc3eTdZb1VHcHdsay1sT2d3WWhLMlB0cldtMVdaamRDMEt3cGVYZXU4NkYzLUJIeTJneEpmQ2hyd1Q3NkNZc1g1aFQyY1pjekhkOUpWam9HWERYNjFCV2V2X1FnOWRnSWlPTW4zT3N6dU5ITWx3ZGJRRjJOVFdBVDZ6MDdoR0NFNW9EZGctWWFUcTFfdTFxYTQyWkxjeDJUa01IOUw5LS1oZnpfNEpqaDJWcTV3?oc=5"
+    },
+    {
+     "titulo": "Projeto quer dar ao eleitor o poder de barrar aumentos de salário de deputados e senadores",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNmRMSlU4X0xYcEVhMUF6YXJCMjZ6RnVVR29HOWxvZmVINWMya1JVZzlVM0pVTk10VEtFMndUMVhPN0Vqb3lXczE4SFlQMlc4dDgxbDYxeWRsN05hd1Q0cENKVGdnNlpMU2ZHekw1NnRURTdQQTliX3F6ZFhZcWs4b19lcXdEbWdrbG85Qkp4dW1nb1NtaEIzVV9hOEpGMDNVa2tYaGVjYy1iNngxM0l0bWVQMkhVTG5qLWVlRlEteUlrZG5GR1VUX3VaM2FxSEJiQzRMTg?oc=5"
+    },
+    {
+     "titulo": "Cleitinho visita sede do Missão e recebe Livro Amarelo de Renan Santos",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVVWQ0IzT2lRU1pXRTZwN1ZBaERjVDVNb2NJNnNvVDkwVE5naHhhRXZzRXhrQ2pUZnF4NVpfVnduTjRzb0ZWOXdjd2F2VjgwQzRUY0xXN1BmdVNrVnhzTVE3cTFDRVBjcWRhZmxXb19OUE9pX2NvQzNvODVSRWRGMFBBU1lveG9YWTZrQkJqVjZ5cjIzSEktLThJQW9SSzJfQ1lEeC1XYmhBc0pBaENn?oc=5"
+    },
+    {
+     "titulo": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml"
+    },
+    {
+     "titulo": "Corte de apelação de Paris mantém condenação de Sarkozy",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy"
+    },
+    {
+     "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
+     "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "É possível recuperar uma internet mais democrática?",
+     "link": "https://www.dw.com/pt-br/é-possível-recuperar-uma-internet-mais-democrática/a-80102446?maca=bra-rss-br-all-1030-xml-mrss"
+    },
+    {
+     "titulo": "US warns of ‘significant deterioration in China’s investment climate’",
+     "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+    },
+    {
+     "titulo": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+     "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml"
+    },
+    {
+     "titulo": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro"
+    },
+    {
+     "titulo": "4 ações sobem mais de 50% e 4 caem mais de 10%: os destaques do Ibovespa em novembro",
+     "link": "https://www.infomoney.com.br/mercados/4-acoes-sobem-mais-de-50-e-4-caem-mais-de-10-os-destaques-do-ibovespa-em-novembro/"
+    },
+    {
+     "titulo": "Gerdau tira dinheiro do crescimento e põe R$ 3 bilhões para manter usinas funcionando",
+     "link": "https://exame.com/invest/mercados/gerdau-tira-dinheiro-do-crescimento-e-poe-r-3-bilhoes-para-manter-usinas-funcionando/"
+    },
+    {
+     "titulo": "Equatorial (EQTL3) aprova JCP de R$ 289 milhões; confira quem tem direito",
+     "link": "https://www.moneytimes.com.br/equatorial-eqtl3-aprova-jcp-de-r-289-milhoes-confira-quem-tem-direito/"
+    },
+    {
+     "titulo": "Bill Ackman sees a ‘bull run’ to end 2026",
+     "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
+    },
+    {
+     "titulo": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+    },
+    {
+     "titulo": "Bolsa e dólar fecham o último dia de novembro em alta",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1clN1Zm95d3Z3RExLTi1qMHM0ajM1TE92U3gtUGVoR3dfYkZzank3eWptYnhnR3JVaFNZaEV3NmtxV1AtZ0JTejU5RF9uRHBMdkVuUmxxeVc1Y1NfWHRtZlZMXzdOaGtuWXZFX1ZhZkY?oc=5"
+    },
+    {
+     "titulo": "Stock Nvidia - Stock NVDA - Resultados, Dividendos, Cotação e Indicadores",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44QTc0LVBWQTlZaDB5UHFxaF9MMjR3OW12OEJZM04wdkNMZVR5QWNGd1lxSFR1Q3FUVndiNnpIT1NUUmpUQmc2N3htYldfQ3B0akE?oc=5"
+    },
+    {
+     "titulo": "Classificados do Edimilson: veja as vagas de emprego da semana de 30 de novembro a 4 de dezembro",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/blog/edimilson-avila/post/2026/11/30/classificados-do-edimilson-veja-as-vagas-de-emprego-da-semana-de-30-de-novembro-a-4-de-dezembro.ghtml"
+    },
+    {
+     "titulo": "Grande Centro de Distribuição abre mais de 400 vagas em Salvador",
+     "link": "https://n1n.com.br/mercado-de-trabalho/121451/grande-centro-de-distribuicao-abre-mais-de-400-vagas-em-salvador/"
+    },
+    {
+     "titulo": "Rendimento médio mensal familiar na Paraíba chega a R$ 6.688,19 e supera média do Nordeste, diz IBGE",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQW95WXNyalFoRUExai1PWTBYcndRQXBpZGh2SFIwSXpZamEtLXNrR2h1ZDdtWERUZTVtdEhydnhuYUZvaXJkRlFkdUpNMlo5Zno0bnFmNHlhb2FVSmJyVU1hRFQyNGowVzVpRlVzZVljY0tycldOS0I4bm1rRzZscklqNUxvX3YweVVwSG00ZGE1RXZ5TVU2Sl94NlJBdDlnSFR4TU9GVVRaRzdISGNidlpWTm4zZ1pUTlhSdGE0M0VXVS1wdjVrY2t0RnJVb1Ruem15Y2l3?oc=5"
+    },
+    {
+     "titulo": "Jovens do Jacarezinho transformam curso de celular em renda extra",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU28yakg3ZHFRbENxeHBCQmhUOEhTQ1pNNWlUbVkzSzhzckNyeGlzTVlKWTVLWUxrME1yWlROTDJBRVdCLVdOQWJTdVRhNXJkZjF5R2RUNmZTclVGaXJkYTRaM0VKeW13b0hJSVhWa3Mtc1hpZllmUWtXbUp2VGNGbmlxT3o0cGkzUWpUTXR2dGFfSldmc3NYMVBBSEh3VTVxTlRhZG9lQ28wYmpZM3c?oc=5"
+    },
+    {
+     "titulo": "Anthropic to announce it has cracked advanced data protection encryption",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5"
+    },
+    {
+     "titulo": "João Alencar rompe ligamento e desfalca Santos para 2027",
+     "link": "https://tmc.com.br/esporte/joao-alencar-rompe-ligamento-joelho-desfalque-santos/"
+    },
+    {
+     "titulo": "Ao vivo: Manchester City x Leeds United | Rodada 13 | Premier League",
+     "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/02-12-2026/Manchestercity-leeds-united.ghtml"
+    },
+    {
+     "titulo": "'You have to CHANGE the rules!'",
+     "link": "https://www.bbc.co.uk/sport/handball/videos/cjlydkxr95q2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Entrada de carros a 200 reais e proibição de som; alta temporada altera regras no Broa",
+     "link": "https://www.jornalcidade.net/rc/entrada-de-carros-200-reais-e-proibicao-de-som-alta-temporada-altera-regras-no-broa/297384/"
+    },
+    {
+     "titulo": "Daae terá novo modelo de conta de água a partir de 2 de dezembro",
+     "link": "https://www.gruporioclarosp.com.br/geral/daae-tera-novo-modelo-de-conta-de-agua-a-partir-de-2-de-dezembro/"
+    },
+    {
+     "titulo": "Concurso Público: 353 vagas em editais publicados nesta segunda-feira (30/11)",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pbkFIZS15TDBscXNXdnl6UkZLZm9STXBmQjNodjJIOGdINll0VzE4NktfaFVFM3haVm90SXBwaEtJcGZvOXoyZ1hXT3JDNS1KUFpQOGVhMjFXWlFzU2NxZ3dvT3N5TDRfYVJUYVh1anhiWDVYODVfcmZMdw?oc=5"
+    },
+    {
+     "titulo": "Vamos falar sobre inclusão e pertencimento na USP?",
+     "link": "https://jornal.usp.br/artigos/vamos-falar-sobre-inclusao-e-pertencimento-na-usp/"
+    },
+    {
+     "titulo": "Leitura da Fuvest, Sophia de Mello Breyner cantou o Brasil",
+     "link": "https://revistapesquisa.fapesp.br/leitura-da-fuvest-sophia-de-mello-breyner-cantou-o-brasil/"
+    },
+    {
+     "titulo": "This bullet-stopping metal foam could make cars dramatically safer",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+     "titulo": "Lançamento: AirPods 5 surgem com 35% OFF na Cyber Monday 2026",
+     "link": "https://tecnoblog.net/achados/lancamento-airpods-5-surgem-com-35-off-na-cyber-monday-2026/"
+    },
+    {
+     "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
+     "link": "https://canaltech.com.br/inteligencia-artificial/anthropic-adia-treino-de-proxima-ia-por-temor-de-roubo-de-tecnologia-pela-china/"
+    },
+    {
+     "titulo": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer"
+    },
+    {
+     "titulo": "OPMbr 2026 premiará professores de Matemática com viagem a Xangai",
+     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/opmbr-2026-premiara-professores-de-matematica-com-viagem-xangai"
+    },
+    {
+     "titulo": "Pé-de-Meia Universitário: quando começa a ser pago? Qual o valor? Quem terá direito a ele? Tire dúvidas",
+     "link": "https://g1.globo.com/educacao/noticia/2026/11/29/pe-de-meia-universitario-quando-comeca-a-ser-pago-qual-o-valor-quem-tera-direito-a-ele-tire-duvidas.ghtml"
+    },
+    {
+     "titulo": "Prefeita Mara Bertaiolli e secretária Natália Resende vistoriam obras da nova ponte da Volta Fria em Mogi",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQjBFbFZTWHRKeFcyZWNSRHZTMmI1SllsTFAwOFVrTTJBZjR2WlVETVZSMlZueURvMHJZbktfTHh2a2ZRR3Azc0VtX0FUNmkwcDVJOTBsUGM2VG5sNWpaX0ZscEpsM1FKR1hZX0ZJUHA2enktS1pQR2FxekdFSFFORjUxUzFkTExneVRMZ05PQVFoRjFHemQ0MHZWcldZd3dPblg2TFByMzZmc01aS0x1YzV5SHItMlNmY0JrMmpvOGhUbVRVWFA1aVIyUW9CRVpEN3R2cWw1eUN5QQ?oc=5"
+    },
+    {
+     "titulo": "Lula confirma: Alckmin estará no Ministério da Segurança Pública no novo governo",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3JlbTJhNHNhYjhlRlZXcDg3NnZJUTJXSUthcF9XaGVlWDdjTEljXzhzakFYVF9zdFpxQkxDWHdNd0FlMmIwcXY4MXVab0c3d21OSDl5eDJTM19xUXRKQjlFTFNTTFR3cktVMGhqZUkxR203c0N1UFRMRVp0RHkyUVdjRVhDSTBOZ21Sb1psSTFIRlkxSFhncDE5WU53dTBOV0NQcHlVRTZ2Y1JNazUzbGRXWXExQQ?oc=5"
+    },
+    {
+     "titulo": "Thomas More imaginou uma ilha sem propriedade privada em 1516: o que a Utopia realmente propunha sobre riqueza e sociedade",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUV9yT3F3NnFOc2dfdkF5MHRjLTRydXZUQ0stY1pYVktpY1R6bWl1T1ZsTzIzdVB4eW1QeDdqcFdLOXkyM0hUX1F4R2ZtVjYzUFZzSml5TXh4WFlYYy1OQVByZ2g5RDlXdXg5SDQzUTZIa3pkbTVaUHIxNUJZRTVtMlBzR1VEaFdHLW1PT29RMDZLdXZNRmNKZ2FERlpFSG5aTjFYTXNwSWo4MTdpS1VDcExxUzBwc2hGa2VUdmxuWVUyVlZMMmo5T2RvVnNGNmgzeGpMV1VYT01yMEJiNGtHV2JmT09RVEc0bDQ4WDdSX2lYMlg0ajE5c3NVYw?oc=5"
+    },
+    {
+     "titulo": "Como ouvimos? Descoberta desafia teoria da audição que rendeu Prêmio Nobel",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkExNXotc3hRZ0NsQjl3Ylh3ZTZMQmtZQkY4SzNaNDlEMEF4SEMweERSRzBzbTlGSGYyMm0xUFpGbnl2TXZTN2tJZzZLZE8zTnBhc0lteTJ1VmVRYzI0VHdfdlJOUXg3bkJ0VDZLMUlVVHowX2NCYmJBREpqVm9XSFVEWUxiSUE1Tm5LZ3NVWkJ0QlRTeXhubVVLSzJkVGwtdWc?oc=5"
+    },
+    {
+     "titulo": "Burial Chamber and Tunnels Found Under Hagia Sophia",
+     "link": "https://www.biblicalarchaeology.org/daily/burial-chamber-and-tunnels-found-under-hagia-sophia/"
+    },
+    {
+     "titulo": "Governo cria grupo para coordenar posse presidencial de 2027",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027"
+    },
+    {
+     "titulo": "Comissão aprova proposta para retirar alimentação escolar do teto fiscal",
+     "link": "https://www.camara.leg.br/noticias/1324250-comissao-aprova-proposta-para-retirar-alimentacao-escolar-do-teto-fiscal"
+    },
+    {
+     "titulo": "Áudio: Velório de Eunício Oliveira será nesta terça no Salão Negro do Congresso",
+     "link": "https://www12.senado.leg.br/noticias/audios/2026/11/velorio-de-eunicio-oliveira-sera-nesta-terca-no-salao-negro-do-congresso"
+    },
+    {
+     "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml"
+    },
+    {
+     "titulo": "Lula confirma Alckmin no comando do Ministério da Segurança",
+     "link": "https://www.poder360.com.br/poder-governo/lula-confirma-alckmin-no-comando-do-ministerio-da-seguranca/"
+    },
+    {
+     "titulo": "Lula avalia nova estratégia, estuda composição com Congresso e pode indicar homem para o STF",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-avalia-nova-estrategia-estuda-composicao-com-congresso-e-pode-indicar-homem-para-o-stf.shtml"
+    },
+    {
+     "titulo": "Quem é Geraldo Alckmin, vice e ministro da Segurança Pública no quarto mandato de Lula",
+     "link": "https://www.jota.info/executivo/quem-e-geraldo-alckmin-vice-e-ministro-da-seguranca-publica-no-quarto-mandato-de-lula"
+    },
+    {
+     "titulo": "Partidos registram maior entrada de filiados em 12 anos, mas só 3 de cada 10 integrantes são mulheres",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjE0Y3lyaUFqUTNOUGZzN0hYQy1ULTdKT1V3dFJpUE94WWRZOFh3a0x5YXFxZW5rdUNQaUp3MTJmcUt6UU1teE9lUUUzWnkyMjA0MlAzRDlka2VibHM5cU4tTGxIdDdHZWJhLVZWcmhuOEd0UXhLaFBjNldyOXRaU1NEVlY0RlJjTFE3Wk5Bb2hrX1pOWDRRQ1RNUk5FX3NuYVhmYkRYRklEOWhSOEx5aHZxcHVwMTlVM1JpZVFGZVF2Z1dfU1JsTV9xeGpOQQ?oc=5"
+    },
+    {
+     "titulo": "Sánchez renuncia à liderança do Partido Socialista após derrota no Parlamento espanhol",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlpHQmZIZUw4OGh2b3B0MkZRYnRKTERwZ2NXTWtzaGRVcWtyZHBCQmswWktXUGxpS0pmN3dCOHAyU3FXYjVraFA2cjRvSlUzWXpWYkJVQVFkMDVnRGd5b3A5NzZzZEE4NEU5TjhrVGpqLUZXM1lhaDluSzRSQjdPUDU2T3VPWl9OblBobFVSTUZZaFRQQl9iMVY1aVNEd1RiaU5zUDlGb3dlbTVaOHp4T2d1eDI?oc=5"
+    },
+    {
+     "titulo": "Page Not Found – Claudio Dantas",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UTjJITjIzZTAzd1M1anJFbUJLU0dUdGNaaENDWDlFRkptYjQwbjFqMFJiY1ItVk9GbXpHd2RpdXRLZTVURXU0N3hBQ3U4b2FBWDdBaDRoN0hUb0lsbkhSYV9vRTZFYldWa2xuT3JReEZKSG50NHN3?oc=5"
+    },
+    {
+     "titulo": "Kim Kataguiri defende tratar bets como cigarro e apoia proibição de apostas",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT3lTdkdyOGdBYnh4YkJGTzFXUG1kTnNUVzNfcTZNMXFGN2dob3c4bjhISE9MRThuZjVULUlXMkF2YjB0QU1IWVBIWTYzU0sybUV6T2ltS1EwdW9PYV9aUVB4WHVLZmR5djM3ckZPVGtabmlCVnFydElnc2otdmQzOFVzWUhMU1JlcUQ0SVNOVXlrd2RYNGhMQTBkNUZ5UHZa?oc=5"
+    },
+    {
+     "titulo": "Cleitinho visita sede do partido Missão e recebe \"Livro Amarelo\"",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV294eXJ4MFR3TV94VjVuSi1udy12b3BLRXRZWXFLdEh2SHhtbm1sZ0tyR1VyaUVPT19UdlJSeXVsRzhMZE5fUFV5R2otMlZublZvMWlJVDV2ekJOTHh3OVd3TVVtV0UyYng5eVlKZVNsbWludUF4NndwRnBoMmRyUklGbWhkdkhDX09lemlXR3RXR21JdFh0UU5qeEp4NkU?oc=5"
+    },
+    {
+     "titulo": "Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-embarca-para-china-em-rara-viagem-internacional-veja-como-e-o-trem-usado.ghtml"
+    },
+    {
+     "titulo": "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola"
+    },
+    {
+     "titulo": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
+     "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Como Jorge Amado virou fonte de renda para a Alemanha comunista",
+     "link": "https://www.dw.com/pt-br/como-jorge-amado-virou-fonte-de-renda-para-a-alemanha-comunista/a-80102502?maca=bra-rss-br-all-1030-xml-mrss"
+    },
+    {
+     "titulo": "Nine nations sign charter for world’s first global defence bank",
+     "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+    },
+    {
+     "titulo": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+     "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml"
+    },
+    {
+     "titulo": "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes"
+    },
+    {
+     "titulo": "Alckmin na Segurança Pública: o que fará o novo Ministério de Lula?",
+     "link": "https://www.infomoney.com.br/politica/alckmin-na-seguranca-publica-o-que-fara-o-novo-ministerio-de-lula/"
+    },
+    {
+     "titulo": "Bolsonaro apresenta melhora clínica, mas segue sem previsão de alta, diz hospital",
+     "link": "https://exame.com/brasil/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta-diz-hospital/"
+    },
+    {
+     "titulo": "Fleury (FLRY3) aprova R$ 174,23 milhões em JCP; confira prazos",
+     "link": "https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/"
+    },
+    {
+     "titulo": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+    },
+    {
+     "titulo": "Dólar fecha em alta de 0,97%, cotado a R$ 5,56; Bolsa avança",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWlfVHhSRmtNVjNqcWc0Wl9IY0FHd1RjeFByeTFjWkNiRWRRcVB0cEtYdTVpdFBzUE04SFMzclhxZVQ1dElzcXlheTR5TnlPa1EwQlZDcWtOclFNZ2RIODkwX2U0SmluYWN0MVlIMjhRMUtyaWwyNWo2N1EtTndTeUtiZXZUdw?oc=5"
+    },
+    {
+     "titulo": "ITUB4 - Banco Itaú - Resultados, Dividendos, Cotação e Indicadores",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TdzJFbjEwRFdLbXJ5dFVQZjk0QW1hbjRoM3lHOWRjZXc2b3p0YjBTaENUQy16eTlVRmhPeW1KS25VWEFfeC1Lb3hYbWFOR280aXc?oc=5"
+    },
+    {
+     "titulo": "Veja concursos abertos e previstos no Tocantins com salários de até R$ 21,9 mil",
+     "link": "https://g1.globo.com/to/tocantins/noticia/2026/11/30/veja-concursos-abertos-e-previstos-no-tocantins-com-salarios-de-ate-r-219-mil.ghtml"
+    },
+    {
+     "titulo": "Curso gratuito de informática prepara jovens para o mercado de trabalho na Grande Fortaleza",
+     "link": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/11/30/curso-gratuito-de-informatica-prepara-jovens-para-o-mercado-de-trabalho-na-grande-fortaleza.ghtml"
+    },
+    {
+     "titulo": "Famílias mais ricas recebem 34 vezes mais que as pobres",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2FFRFFOMHJXYTZuM2MydVFfOEE0NzdidzNEWGU3WldMLXFBdGt3SGdxWkRhOUdKUGJsNmtwdDlRTFJoLVNmRzg4WVpYY3dCeG1jMDB0Q2dHWDJvUkEySTFXd1NVUjdsNkZoMW1LeHlyUEs1T1hpOW5vWG80Skd5NnNnT0FNdUJFbkUzLTIyNzliY24yNzdtdXBTVXhhLVV2ZlhTUE11Z2JHYmxpdUNvSFg0VjRER05NOGFzMml0RWEySmRYbmNQYw?oc=5"
+    },
+    {
+     "titulo": "Projeto capacita moradores com foco em ceias de Natal e renda extra",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHpDM3YzTjBmaFp6QjkxMjYzQWRFVWRYTzZJQWZzMGo4dWVpMGNkLWxmRjQ0RVMxMU1wcW9DUnRxOUpFX0NaVXhuRm1oOGk1R3lHcndSSHFJd3YyeHBfS05PajQ3UHFacnVKdTJnbEhQLVpqX09nLTVNYUwtSndjOUpLaXBIU2xnRXhWQ19CR2QySG9Nbml1R2RUZTBEYl9mUDhwejV4X3hPeDVsaTZXZA?oc=5"
+    },
+    {
+     "titulo": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVI3NUQxck0wdlJoZ3ZRR29rR01yQlJJVWZGTmZxUi1ubFN3N0RiRjlTYlBfR0JWR1FvNlF0WkZDQlJtT3l5b0hNejZIbzY4T0lZaUowelpyb19pLWtrekcwdGdPMGY1c3lRSW00UkFUNkxtb0ZmVTVnM3M1Tk5CZg?oc=5"
+    },
+    {
+     "titulo": "CEO da Fúria Novorizontino nega vínculo societário e influência de Neymar",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzE1LS1KRmdJNjVsYUVuZ2FaUGtIRXhVMklRUGJSNEE2WHJseFlITjdUMTF0YVJ0b1NnVTlxQmdJZTg4V3VwUUozNTJOLUFLRHc0eVE5QkZySXQxSEJLOFNtNHNNTnFrLWViUlRNcWlOdHhtMnZDNHJiYi03WWszTW9GODdmUWtYdS1jdGVTS1F0eE0zalk3TmJHZ2VTMXNRMV9NT01yeGc2VWg4R2VVU2dhbGhXbmhDTmxVMTJ6RkNmY25oLXc?oc=5"
+    },
+    {
+     "titulo": "Surpresa: astro do Manchester City pode chegar ao Al-Nassr \"de graça\"!",
+     "link": "https://www.goal.com/br/not%C3%ADcias/surpresa-astro-do-manchester-city-pode-chegar-ao-al-nassr-de-graca/blt85bd5c83f37f8fa0"
+    },
+    {
+     "titulo": "Man City ask for explanation over five decisions against Arsenal",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm1wrl4epr30o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Prefeitura de Rio Claro sorteia apartamentos do Residencial dos Bosques para 144 famílias",
+     "link": "https://www.jornalcidade.net/rc/prefeitura-de-rio-claro-sorteia-apartamentos-do-residencial-dos-bosques-para-144-familias/297379/"
+    },
+    {
+     "titulo": "Dezembro terá calor acima da média e chuvas irregulares no Brasil",
+     "link": "https://www.gruporioclarosp.com.br/geral/dezembro-tera-calor-acima-da-media-e-chuvas-irregulares-no-brasil/"
+    },
+    {
+     "titulo": "Daae terá novo modelo de conta de água a partir de 2 de dezembro",
+     "link": "https://www.gruporioclarosp.com.br/geral/daae-tera-novo-modelo-de-conta-de-agua-a-partir-de-2-de-dezembro/"
+    },
+    {
+     "titulo": "Aprender a duvidar: uma tarefa da educação",
+     "link": "https://jornal.usp.br/artigos/aprender-a-duvidar-uma-tarefa-da-educacao/"
+    },
+    {
+     "titulo": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
+    },
+    {
+     "titulo": "Anthropic adia treinamento de próximo modelo de IA por segurança",
+     "link": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/"
+    },
+    {
+     "titulo": "Por quê Marvel ficará um ano sem filmes entre Vingadores: Doutor Destino e Guerras Secretas?",
+     "link": "https://canaltech.com.br/entretenimento/por-que-marvel-ficara-um-ano-sem-filmes-entre-vingadores-doutor-destino-e-guerras-secretas/"
+    },
+    {
+     "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
+    },
+    {
+     "titulo": "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento",
+     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento"
+    },
+    {
+     "titulo": "GTA 6 é sucesso entre adolescentes mesmo com classificação indicativa +18; especialista explica riscos e papel dos pais",
+     "link": "https://g1.globo.com/educacao/noticia/2026/11/29/gta-6-sucesso-entre-adolescentes-riscos-papel-dos-pais.ghtml"
+    },
+    {
+     "titulo": "Obras de esgoto devem beneficiar 3,4 milhões na Grande SP",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcjJqWWcwbENEcGtBTm9JQy1zZEswc2k2Zm9zQ1JDNGduUmRMUmNvRGcxTVZFbWV3cFlrU1R5TnJIZ3BUdnIxUjdtNUdIUUNiendmX1pBTFRSX3puSFQtaVR3UVBCWlFfWENwSXNaTXJVcC0ydlJ2WHFyemFqQ29NTGd6bmFJMHV6QVRYZUJXSGdabllpWkNfWlFfM1lvelNlLXh6NlZLN1lYT2hjOVRKVFV1TW05ZEdxa181M21ON3lwY1lSWG5hMlB5bkFvM1dsVjJLVnU2R2FYR21YdDUwYkRteS0?oc=5"
+    },
+    {
+     "titulo": "Lula confirma Geraldo Alckmin no Ministério da Segurança Pública",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTFQellpQVZ0Uk80RlZNUWhDSnRZTjBYNXlBcm01NUgxNlo2aFlXNmhxcVdVMExETGZRVm1TVzVhRVFSUzBaSFFDOC10RHk0dVhkYnFDX2ZmMjZkWnZnOFRZUG5aaWhwclFvbVhZMFlGMnZ2blZrT3Azek5qMFFMbG5OcGpkTTNUZXpUOUhUSHVlNXp2Y1NMSGJNSGNuNXVkMlk2cw?oc=5"
+    },
+    {
+     "titulo": "Voltaire, filósofo francês, sobre o perfeccionismo: “O ótimo é inimigo do bom”",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkNJdVBzZUhvUm9OdGZoQWFnWUVoU3BDc085VF9nQ283U2d2dU42X1BmME1kVEFPWWw1aDBXYlZPRVg1ekF6ZTJEUHliTFRDcEJqUmZFSURCelBBXzA4WmFyellSeVBzTTllQkhUUDVNdURBdk9Zc05UVk1pSjdENm5nVERJZ2NndjhWYzRKR3hwZFVNdUFSRUpWOVBBNGJkTUxOQUV1Ti1IRVpD?oc=5"
+    },
+    {
+     "titulo": "Como os computadores ajudam a descobrir novos medicamentos",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbXZ0dlMwcXQweDRnZ29fUS1EcnVwS2FBM0tzZ2ozZl9DNlBBa1g1WjVvSjZjQWZjTW5hcWZmVlJHeXROZEZPekVHMF9acF9wbjZLa0R4Tl9hRFhYNlZCZUowUVdva0xxTTRjMWdGaUVPTE5mSkc0MEtWaDRtM1NlNTdabm02M0plbjJkTFpKS2dQdS1PTGJwZQ?oc=5"
+    },
+    {
+     "titulo": "The Birth of Writing",
+     "link": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/birth-of-writing/"
+    },
+    {
+     "titulo": "Deputada pagará R$ 100 mil para encerrar ação sobre assédio eleitoral",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral"
+    },
+    {
+     "titulo": "Comissão aprova limites de alunos por turma na educação básica pública",
+     "link": "https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica"
+    },
+    {
+     "titulo": "Novo marco legal para sistema de pagamentos está na pauta da CCJ",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj"
+    },
+    {
+     "titulo": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml"
+    },
+    {
+     "titulo": "Apple fecha acordos com veículos de imprensa para alimentar IA da Siri",
+     "link": "https://www.poder360.com.br/poder-tech/apple-fecha-acordos-com-veiculos-de-imprensa-para-alimentar-ia-da-siri/"
+    },
+    {
+     "titulo": "Líderes do PL defendem que reunião de Valdemar com Lula seja remarcada",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/lideres-do-pl-defendem-que-reuniao-de-valdemar-com-lula-seja-remarcada.shtml"
+    },
+    {
+     "titulo": "Ministro diz que novas portarias para regulamentar fim da escala 6×1 saem nesta semana",
+     "link": "https://www.jota.info/trabalho/ministro-diz-que-novas-portarias-para-regulamentar-fim-da-escala-6x1-saem-nesta-semana"
+    },
+    {
+     "titulo": "Léo Prates diz que só decide sobre Prefeitura de Salvador em dezembro de 2027 e desafia críticos: 'Qual evento fiz de pré-candidatura?'",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQM3I3ZTdLYXVaR1R2cUNEUWQxeEl4MVdxUW1vUlA5aHNPOGl0QU81X3BIYzdzVEx0eG0xVWdrZTBZR1pqd0hMb0k1MTJ5VTRHWHh6a0ViVG9aLXZYRGtSck1FXzhRZjBJSzJtVUVEWTd5MGdWMmZ6RkhzajA1c0IzVkx6UTlqUDdLcHQwZ0VqMmFqZjBYeHkwNktZQXFrdkJRZVU0eXBtMGlsQllheEJuSnVVNHVsOEprWGJ3eTNKN2xIa01RX051eWRKQ2pQeXMzT0dCYThWOV9nVHdLV2NIdFZ1T2pXbTRLQUdtLUNKclQ2YkpnM3c?oc=5"
+    },
+    {
+     "titulo": "Partidos de direita conseguem maioria nas eleições da Espanha",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnJuaEkzOUlVVE8zYnNycXdMaWhFSFVKWkxTM05UZmxoeGtTVlo3eHk0bjBXUkVjZzM4Nk5HYnByMzdESGNqQklacW95Nk8yTlpSMzhTSXU4UGg5YWJFQzN3MzlMLTV5THY1T1YtQnIwa0FqbnhnY1dhUGpHelIwQ21vdnpQdmU5YU50QTk3WVgyM21VaVE?oc=5"
+    },
+    {
+     "titulo": "Renan Santos faz autocrítica e reconhece que discurso de “Prendeu, Matou” afastou eleitores",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkJaSG9xVTNKcXFBYnVXT19XcmxMVXUzYkstVkdoMnltZHB6bzZfNXg3TVJiU1NTc0F4N1RGaWJNblJvTjEydGJic2FUWWlGakJxNHBQNG1EM3hEQ01FUzY4cWo2Yms5M3Q3VzNELUU0bXptU3dxWGtiNzN3MGhEY043Zy05Um1HZm1IR0lPZjdUZWxIQU93M0pqaWJyNmNvOF9DTmVZd1RveGljdVFIbmRGTGc0Y3JrMjJQMF9zLTA?oc=5"
+    },
+    {
+     "titulo": "Projeto de Kim Kataguiri pode travar efeito cascata nos salários de deputados estaduais e vereadores",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNME10MDVseUVpMlM4NnRQOU1vTTlkOFI0R2lOVFlGMlMzcnozRTMxTjFIV0V1QW42ajlGaUFsZnZtTnY0N3M2QlBiYmdxb2M5QTV5TjdXbFkyZTQzbUdFSkZ2M3FGdk5uSEg3aW1xUDVVdnVmdkRHWWRULWlVX1lJcnRIcmRRb00wTzVtS2xPbGJYRHExR2NUWnkxbVNDemdpbUlfNHJHb3EzZXV3QXI4TVhyYl96OFJyWm5Bd0ppOHdZdWN2MVRJbGFsVmNpaU1LUzNn?oc=5"
+    },
+    {
+     "titulo": "Cleitinho se reúne com Renan Santos na sede do Missão após elogiar integrantes do MBL",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM3hlTEpoSFE3c0ZGR1FUck8zMkcwR0dyYnVpMUZfcWFiWDlVN1hweWZpenNlUW9pWTNkQk5WUHVYLVV2ZklQNkwzOHNOTEQ4TG1EQXNVbGYzUmRUZnNtUG1xdWJaM2NRZmVYSHBSSFYxTURWRmhFbjhJc0RLY1NKcTd0WUE3dktQUmFkaXhCRjVGQnRwV1NNTi1odFdXTF9BdmxRaVo1YVBiWm4yRHIyTkJtMkZlUEVWRXBwc2xaM3I?oc=5"
+    },
+    {
+     "titulo": "Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml"
+    },
+    {
+     "titulo": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto"
+    },
+    {
+     "titulo": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
+     "link": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Estudo aponta por que o coração não se regenera",
+     "link": "https://www.dw.com/pt-br/estudo-aponta-por-que-o-coração-não-se-regenera/a-80100727?maca=bra-rss-br-all-1030-xml-mrss"
+    },
+    {
+     "titulo": "Poland’s president blocks bid to ease restrictions on abortion",
+     "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss"
+    },
+    {
+     "titulo": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml"
+    },
+    {
+     "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
+    },
+    {
+     "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
+     "link": "https://www.infomoney.com.br/politica/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/"
+    },
+    {
+     "titulo": "Lula oficializa escolha de Alckmin para comandar Ministério da Segurança Pública",
+     "link": "https://exame.com/brasil/lula-oficializa-escolha-de-alckmin-para-comandar-ministerio-da-seguranca-publica/"
+    },
+    {
+     "titulo": "Isa Energia (ISAE4): Axia (AXIA3) volta a despachar ações e fatia cai para 6%",
+     "link": "https://www.moneytimes.com.br/isa-energia-isae4-axia-axia3-volta-a-despachar-acoes-e-fatia-cai-para-6/"
+    },
+    {
+     "titulo": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+    },
+    {
+     "titulo": "Ibovespa fecha em +1,01%; dólar sobe a R$ 5,57",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVlKTDRqekpFZG5idXVLOHZwZURaclRjRkQ3amNkNXpKTXJ1YU56U1Y0NjBMTGt6Y2x0b2dMMzJqbENRUDI4R292NXFURENnMGh0dG9MZlVHTWYxN3hWdHRqN2NFUWFyaFRNZEViOUhhcklYZG9CNzJlUTFoemNvTE1B?oc=5"
+    },
+    {
+     "titulo": "Cathie Wood Just Bought $9 Million of SpaceX",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1heXFObllzbW9tZ1lDaUdicmx1NkNDTXRxM254TUNGV3ZBdHpBWkxBajFUTXp6alhxWjNZNkdjTV8yZkpUbnZoeVI2dkhaWVZRMnM1Zzc1cEFQMXBEODJ1ZHRFbUNCTl9TUThTV09WelZ3blNMYktuRmdlQzdYQQ?oc=5"
+    },
+    {
+     "titulo": "Concursos e seleções em PE têm mais de cinco mil vagas e salários de até R$ 16 mil; saiba como se inscrever",
+     "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/11/29/concursos-e-selecoes-em-pe-tem-mais-de-cinco-mil-vagas-e-salarios-de-ate-r-16-mil-saiba-como-se-inscrever.ghtml"
+    },
+    {
+     "titulo": "Uberlândia encerra outubro com mais 500 novos postos de trabalho e saldo acumulado anual de quase 3,9 mil empregos criados – Portal da Prefeitura de Uberlândia",
+     "link": "https://www.uberlandia.mg.gov.br/2026/11/30/uberlandia-encerra-outubro-com-mais-500-novos-postos-de-trabalho-e-saldo-acumulado-anual-de-quase-39-mil-empregos-criados/"
+    },
+    {
+     "titulo": "Desemprego cai para 5,1% e volta ao menor nível da série histórica",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTkp2N1I0U1RKc0pCbjZQR1B5XzNwZ3VxZWc4RkREWEZObmU4RDhnVmFiRzdHUkhjWEJkR24zTnZoWFVzWlNkUUtHcy00amdYMWFxVnRoSlZlOEFCOFYxTk41NXVodE1UUmE3eGZB0gFzQVVfeXFMTlY0Tkdpb3NpTXNscDE5ZkVFQmREUExIbTJ0dnVOWTYwT2VyeDRlUkxNV25IRGRjOG1scEhoU1UzTHFkSV9IM05UVnNSaVZ0bHBMbnFyY1c0QW12MF9COTdFc19ncFFlMEpqTTBBRDF4RWZLdw?oc=5"
+    },
+    {
+     "titulo": "Prefeituras podem ganhar dinheiro extra em março, afirma deputado Júlio César",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0N0bTllUWRMZFVZVkE1QW5reHZOMWVxbG1qUDF3MFdOdXJYM0Y3b1Z1anZKZlZMaGhpMl8zQmRWZFpRZE9KNnAxSVVEMG5abU01VTNpaFN6aThWT292T2Z5WmVkSHIybGhZTDlRUWJPTUFsQ2l4NDNSZ0V1SnZZbjZCVXc0VDlWMjRpYWFMN3hndWZGbkgwRC0ydnNtY2w2aU9YUUMxTndhWWljZjgyV1l1SXEzR01kSElFV1g4UnNwN2FVeFdlUm0zOXEzUHh3Zm9DLXZtYmRtVFXSAdsBQVVfeXFMUENDdG05ZVFkTGRVWVZBNUFua3h2TjFlcWxtalAxdzBXTnVyWDNGN29WdWp2SmZWTGhoaTJfM0JkVmRaUWRPSjZwMUlVRDBuWm1NNVUzaWhTemk4Vk9vdk9meVplZEhyMmxoWUw5UVFiT01BbENpeDQzUmdFdUp2WW42QlV3NFQ5VjI0aWFhTDd4Z3VmRm5IMEQtMnZzbWNsNmlPWFFDMU53YVlpY2Y4MldZdUlxM0dNZEhJRVdYOFJzcDdhVXhXZVJtMzlxM1B4d2ZvQy12bWJkbVRV?oc=5"
+    },
+    {
+     "titulo": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1p2MXNoTVVSbW1xdm5oRTBnWTUtZmVwQ2dabXlGNGVwVXU1THpTYUo2RkdHcEhHcXJ4cUE5dzB0U1FnajJBcUZ0SjQ1SGtBNzVqWnZiQUN0ekJlZXRITm9pZmZqUFhidXJUWjBBeV84aUI2Vm5VQk1wdE4xdjZnYUdObw?oc=5"
+    },
+    {
+     "titulo": "Quem fica e quem sai no Santos em 2027?",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxdkI3Q0RlUVh6cTlVRmV5YlJ3VFVuTXlveVh5T3l4TFFJV2V0dGFjZWg3dThBNEpnMnZmZmZKYmxfUHd5di1xU0UyWHBhRmxUX0p2WWJrbkstSHVqRkFaS2s2ZXNXZjdmVXpZNV9OSG10SlUxLWozUXB3?oc=5"
+    },
+    {
+     "titulo": "\"Com todo o respeito pelo Sporting, não é o mesmo nível\": Emmanuel Petit aperta Gyökeres após duelo com o Manchester City",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlNPQjNZNFZxSDNGVFdjaEdHRDcydi1CQ0J2dFNtYTRRSDdaUWJBVVNsRmg5S1J6cW5MVHFxNUlkVjRpNkJRVjdKZ3FGUnBaMUhlejFTaWRlWEVLQ3p1dzZ2d0p6SW1RRThzRlJjNFViSHVJU1lCUnBhSThOYzlzWXdTQ1l3MmIwLS1pRDYtLVlaY1Y5YUpIYmc5RHRiRWM?oc=5"
+    },
+    {
+     "titulo": "Man City contact Pro Ref over incidents v Arsenal",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Atletas de Rio Claro conquistam medalhas no Campeonato Brasileiro de Kickboxing",
+     "link": "https://www.jornalcidade.net/rc/atletas-de-rio-claro-conquistam-medalhas-no-campeonato-brasileiro-de-kickboxing/297376/"
+    },
+    {
+     "titulo": "Falecimentos desta segunda-feira 30/11/2026",
+     "link": "https://www.gruporioclarosp.com.br/falecimentos/falecimentos-desta-segunda-feira-30-11-2026/"
+    },
+    {
+     "titulo": "Savegnago Supermercados adota escala 12x36 em nova loja de Campinas (SP)",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWVoX0lWcWp4dGhHRTZvT05kZU1aRFlIU1FZXzVrTDBQU24zV3BiTng0dm41cmo5RVNvVkZSMHB2eF83dDFkRTU4bU4teE1KaXg5UkJHZFVEcDNlajJYaUhmQ3FDV25SbkNWRzVsSWMxOXJXUVlYdm1GRXkzU1RtMmNSR0hZUUpEbXA2TUQ1UUI4Q2Z6ajMzY1VjRXVON0pUdUZlTmxmNWhYTXhK?oc=5"
+    },
+    {
+     "titulo": "50 anos de Fuvest: livro resgata a história do vestibular e seus impactos na sociedade",
+     "link": "https://jornal.usp.br/universidade/50-anos-de-fuvest-livro-resgata-a-historia-do-vestibular-e-seus-impactos-na-sociedade/"
+    },
+    {
+     "titulo": "600 years of collective happiness research points to one surprisingly simple secret",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+     "titulo": "TV 4K LG QNED 65″ cai 36% em até 12x com cupom na Cyber Moday",
+     "link": "https://tecnoblog.net/achados/tv-4k-lg-qned-65-cai-36-em-ate-12x-com-cupom-na-cyber-moday/"
+    },
+    {
+     "titulo": "Série B soma 63 milhões de visualizações no YouTube em 2026",
+     "link": "https://canaltech.com.br/internet-e-redes-sociais/serie-b-soma-63-milhoes-de-visualizacoes-no-youtube-em-2026/"
+    },
+    {
+     "titulo": "Fies convoca lista de espera para vagas remanescentes até esta segunda",
+     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/fies-convoca-lista-de-espera-para-vagas-remanescentes-ate-esta-segunda"
+    },
+    {
+     "titulo": "Obras do Rodoanel avançam com conclusão de pontes e viadutos entre Cuiabá e Várzea Grande",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWF4c05BZ2dqNnNhM0pSakV1Q0lDMzBCNXJjbHpNS0pRWU5YOERzMXZwRmhrODFobzgzc1RsOTNYV2xJRmc0d2w2NU5CUkl1RURvQVdfM2JDWEo5ZkRKRUxVRnVBZU8xYmh4STJ5UUZUdnEtNFJ3MDZGRWFGS2RpeXM5RThKeVlIUVItWUNmd284NEh5eUZQU050dEt1aGw2UXhOR0RWakV1UkpZYUpCZXNwdWEwalJGMGxCODNJcE50U2Q2N2lJUWVZTlg1Y0hTbDQ3cVZ3?oc=5"
+    },
+    {
+     "titulo": "Lula anuncia Alckmin como ministro da Segurança Pública no novo mandato",
+     "link": "https://diariodorn.com.br/lula-anuncia-alckmin-como-ministro-da-seguranca-publica-no-novo-mandato/"
+    },
+    {
+     "titulo": "A psicologia afirma que quem ri de uma gafe inofensiva não apenas costuma ser visto como mais simpático, mas também como mais competente e autêntico",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2Rqd1duQ1B6RmFuYkhkaGpIaG1XcjJKQ0l6eUgzV3JCdEU3T3pOYVBWQjVXSzFfaEUzSkN1S09BV1VLeW9DOV9lcXhPZnJmQVJOZy1PSlRISmgyTWZCU0UtWHNaME1zUm5KanllcFVoSDJOVFY1T25Qa1ZiMTB4WjJBZGhVT1FzQ2VCUUd0QUo1MnlrTUh2Yk5ONUNjUDlQb1A0Xy02bU5iVk9QLWVGcVZoZTIxWDZiSEc0ak95TXhCcmpWVDF4NDZKR1NvOEpJTEFJUmVtc2VjNFRzdzczeWtSNzcySmdTTDVpLXdodUYxMWpianpZZHF1WDJiN185dWF4Q0NWN292QXdqbFZJ?oc=5"
+    },
+    {
+     "titulo": "Cortisol é um aliado da gravidez, e não um inimigo",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSHpMc0RValVtVGd3blgtX2ZVRm1NVE9UWEFialBkaFd4VzhaOU1fdWFEbmpSSWFwLW5aaVRzVXRyWFVCMElPWUozWHNValRwTWk0ZHlFZHpGV0dhSWV4RmZzNmMxUlZuQUtVSjBuVDNIQlVrOUM1b2FRam01eDhzR2xn?oc=5"
+    },
+    {
+     "titulo": "The Nicea Church: Where Did the Council of Nicea Meet?",
+     "link": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/nicea-church-council-of-nicea/"
+    },
+    {
+     "titulo": "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso"
+    },
+    {
+     "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
+     "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores"
+    },
+    {
+     "titulo": "Senado pode votar aumento de punição para uso de celular em presídios",
+     "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios"
+    },
+    {
+     "titulo": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml"
+    },
+    {
+     "titulo": "STF tem maioria para manter passaportes de Flávio cancelados",
+     "link": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-passaportes-de-flavio-cancelados/"
+    },
+    {
+     "titulo": "Trabuco encontrará Durigan e pode visitar ministério para iniciar transição na Fazenda",
+     "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/trabuco-encontrara-durigan-e-pode-visitar-ministerio-para-iniciar-transicao-na-fazenda.shtml"
+    }
+   ],
+   "roteiro": "LEO: Segunda-feira com cara de recomeço e trânsito carregado logo cedo nas grandes cidades. tá no ar a edição de hoje do Radar Panorama, seu podcast diário de notícias, segunda-feira, 30 de novembro de 2026. Eu sou o Leo, firme e forte por aqui.\nANA: E eu sou a Ana, pronta pra explicar tudo o que deu o que falar nas últimas vinte e quatro horas.\nLEO: Pô, o dia mal começou e Brasília já entregou um giro completo de novidades.\nANA: Muito movimentada.\nLEO: Teve anúncio oficial de peso saindo direto do Palácio do Planalto.\nANA: E que chamou atenção pela escolha de quem vai comandar uma área bem delicada.\nLEO: A segurança pública.\nANA: Exatamente. O governo mexeu as peças no tabuleiro pra tentar responder a uma das maiores cobranças da população.\nLEO: Bora detalhar isso agora.\n---\nLEO: O presidente Lula confirmou quem assume o novo Ministério da Segurança Pública.\nANA: O vice-presidente Geraldo Alckmin foi o escolhido pra chefiar a nova pasta.\nLEO: Peraí, ele vai acumular os dois cargos?\nANA: Vai sim.\nLEO: Caramba.\nANA: Alckmin continua como vice-presidente da República e assume o comando da Segurança Pública.\nLEO: Mas o ministério já existe no papel?\nANA: Ainda não.\nLEO: Ué, como é que pode?\nANA: Tem todo um rito legislativo antes de a caneta funcionar.\nLEO: Explica como é esse caminho.\nANA: A criação da nova pasta depende da promulgação da PEC—\nLEO: —Aquela que passou no Senado no começo do mês?\nANA: Essa mesma. O texto foi aprovado em dois turnos lá no início de novembro, mas ainda falta a sessão solene.\nLEO: Que tá com o Davi Alcolumbre.\nANA: Isso. O presidente do Senado precisa marcar essa sessão de promulgação pra emenda virar parte da Constituição.\nLEO: E aí o governo publica o decreto?\nANA: O governo vai enviar uma medida provisória pra criar a estrutura oficial do ministério de fato.\nLEO: Entendi.\nANA: A expectativa do Planalto é formalizar tudo já na semana que vem, com Alckmin assinando a posse.\nLEO: Mas me diz uma coisa: por que colocar o Alckmin nessa cadeira?\nANA: Tem motivo político e motivo prático nessa escolha.\nLEO: Fala da parte prática primeiro.\nANA: Alckmin governou o estado de São Paulo por catorze anos.\nLEO: Bastante tempo.\nANA: Foi o período em que o estado enfrentou a expansão das facções criminosas dentro e fora das cadeias.\nLEO: É verdade.\nANA: Na época, a gestão dele criou presídios de segurança máxima regionais e isolou lideranças do crime organizado.\nLEO: Teve redução nos homicídios no período, né?\nANA: Teve sim, os índices caíram bastante ao longo dos anos, embora a atuação policial tenha recebido críticas fortes de entidades de direitos humanos.\nLEO: E o lado político disso?\nANA: Alckmin tem excelente trânsito com governadores de todos os partidos, inclusive da oposição mais dura.\nLEO: Isso ajuda no diálogo.\nANA: Ajuda demais. Como a segurança pública no Brasil é gerida principalmente pelos estados, o governo precisava de alguém que conseguisse sentar pra conversar sem criar picuinha ideológica.\nLEO: E o que essa nova estrutura muda pra quem tá ouvindo a gente no ônibus ou no carro agora?\nANA: Imagina a segurança hoje como uma orquestra onde cada—\nLEO: —Cada instrumento toca numa rotação diferente?\nANA: Exato, viraria uma barulheira danada.\nLEO: Bagunça pura.\nANA: Hoje a Polícia Federal faz a parte dela, a Polícia Civil faz outra, a Militar atua na rua e as guardas municipais correm por fora.\nLEO: Cada uma pro seu lado.\nANA: A PEC tenta integrar esses bancos de dados e criar diretrizes nacionais de combate ao crime organizado.\nLEO: Compartilhar inteligência de verdade.\nANA: Isso. E tem outro ponto bem concreto pra execução das penas.\nLEO: Qual?\nANA: O texto prevê que chefes de facções criminosas cumpram pena obrigatoriamente em presídios federais de segurança máxima.\nLEO: Sem moleza.\nANA: Exatamente. Sem facilidade pra transferência e com regras bem mais rígidas pra visitação e comunicação.\nLEO: E o financiamento dessa estrutura toda?\nANA: A PEC garante verba contínua e vinculada pro fundo de segurança pública, pra que os estados não fiquem sem recurso de um ano pro outro.\nLEO: Lembra que o Alckmin já acumulava a vice com o Ministério do Desenvolvimento até abril?\nANA: Lembro perfeitamente.\nLEO: Ele virou o coringa do governo Lula pra pastas estratégicas.\nANA: É uma figura moderada que traz estabilidade e passa segurança pro eleitor de centro.\nLEO: Resta saber se o Congresso vai aprovar a medida provisória sem enrolação.\nANA: As negociações nos bastidores já começaram pra garantir que a transição de estrutura seja rápida.\n---\nLEO: E a política hoje teve um clima de luto em Brasília.\nANA: Morreu no domingo o ex-presidente do Senado, Eunício Oliveira.\nLEO: Tinha setenta e quatro anos.\nANA: Tinha setenta e quatro anos. O falecimento aconteceu em Brasília, onde ele morava.\nLEO: Uma figura bem conhecida no MDB.\nANA: Muito tradicional. Ele presidiu o Senado e também foi ministro das Comunicações no primeiro mandato de Lula, lá em dois mil e quatro.\nLEO: O presidente se manifestou sobre a perda?\nANA: Lula divulgou uma nota oficial lamentando a morte e—\nLEO: —E destacou o diálogo que eles tinham?\nANA: Isso, o diálogo sempre respeitoso que mantinha com Eunício.\nLEO: O velório vai ser aberto?\nANA: Vai sim. O velório acontece nesta terça-feira, no Salão Negro do Congresso Nacional, das dez da manhã às uma da tarde.\nLEO: Qualquer pessoa pode ir prestar homenagem.\nANA: Isso. E o sepultamento será no cemitério Campo da Esperança, na Asa Sul de Brasília.\nLEO: Uma perda marcante no cenário político.\nANA: Sem dúvida.\nLEO: E no STF, a Primeira Turma formou maioria pra manter uma decisão importante sobre o senador Flávio Bolsonaro.\nANA: As medidas cautelares impostas a ele continuam valendo integralmente.\nLEO: Isso inclui o passaporte preso?\nANA: Continua com o passaporte retido e suspenso pela Justiça.\nLEO: E ele tá vivendo no exterior, né?\nANA: Ele desembarcou nos Estados Unidos logo após as eleições e permanece lá.\nLEO: Quem votou pra manter essas restrições?\nANA: O relator foi o ministro Alexandre de Moraes, e os ministros Cármen Lúcia e Flávio Dino acompanharam o voto dele.\nLEO: Três a zero por enquanto.\nANA: Falta só o voto do ministro Cristiano Zanin, mas—\nLEO: —Mas a maioria já tá garantida no plenário virtual.\nANA: Exatamente.\nLEO: Vocês comentaram no episódio de sábado que o Flávio Dino tinha suspendido catorze emendas orçamentárias do Flávio Bolsonaro, né?\nANA: Comentamos sim. Naquele momento foi a trava na execução de quase setenta e nove milhões de reais em verbas.\nLEO: E agora a trava foi na área criminal e de passaporte.\nANA: Exato. O STF entendeu que a retenção do documento é necessária pra evitar qualquer risco às investigações em andamento.\nLEO: A defesa tentou reverter de todo jeito.\nANA: Pediu a liberação do documento alegando direitos políticos, mas o pedido foi rejeitado pelo colegiado.\nLEO: Enquanto isso, teve dirigente partidário fazendo autocrítica em público.\nANA: O coordenador do Partido Missão, Renan Santos, surpreendeu durante um evento do MBL.\nLEO: O que ele aprontou?\nANA: Ele admitiu publicamente que a campanha cometeu erros estratégicos graves no tom do discurso.\nLEO: Tipo o quê?\nANA: Disse com todas as letras que aquele slogan antigo—\nLEO: —O prendeu e matou?\nANA: Esse mesmo, ficou no passado e precisa ser abandonado.\nLEO: Peraí, o próprio criador dizendo que errou no tom?\nANA: Ele reconheceu que esse tipo de frase afastou o eleitorado moderado e criou barreiras pra construção de alianças políticas.\nLEO: Olha só.\nANA: Afirmou que o foco agora deve ser o diálogo democrático, a gestão pública eficiente e propostas de responsabilidade fiscal.\nLEO: Engraçado que a gente comentou no fim de semana inteiro sobre o Partido Missão.\nANA: Pois é. No sábado a gente falou da visita do governador Cleitinho à sede deles pra receber o Livro Amarelo.\nLEO: E no domingo a notícia sobre o projeto do Kim Kataguiri.\nANA: Aquele projeto pra condicionar aumentos de salários de parlamentares a plebiscitos populares.\nLEO: Exato. Eles estão tentando emplacar uma pauta de gestão e transparência.\nANA: A mudança de discurso do Renan Santos vem justamente pra tentar dar uma cara mais institucional ao partido e limpar o desgaste do radicalismo.\nLEO: Resta ver se o eleitor tradicional do grupo vai aceitar esse recuo sem reclamar.\nANA: É uma aposta de longo prazo que vai ser testada nas próximas eleições.\nLEO: Mudando pra Esplanada, o Palácio do Planalto recebeu um ato marcante nesta segunda-feira.\nANA: Foi o encerramento do Mês da Consciência Negra com entregas de regularização fundiária.\nLEO: O que o presidente entregou por lá?\nANA: O presidente Lula assinou a entrega de vinte e seis títulos de domínio para dezessete territórios quilombolas de vários estados.\nLEO: Isso dá a posse definitiva da terra pras comunidades.\nANA: Posse definitiva e segurança jurídica pra morar e produzir.\nLEO: Teve mais algum decreto assinado?\nANA: Sim, decretos declarando áreas de interesse social pra acelerar outros processos de titulação que estão na fila.\nLEO: E na parte de apoio institucional aos municípios?\nANA: O governo anunciou a construção de dez novas Casas da Igualdade Racial ao longo de dois mil e vinte e sete.\nLEO: Hoje funcionam quantas?\nANA: Atualmente só existem seis dessas unidades no país inteiro.\nLEO: Elas servem pra quê?\nANA: São centros de atendimento jurídico, psicológico e social pra vítimas de racismo e de intolerância.\nLEO: Boa iniciativa.\nANA: E teve um momento de cobrança direta no palco.\nLEO: O que aconteceu?\nANA: A vice-presidente do Conselho Nacional de Promoção da Igualdade Racial, Marina Duarte, usou a palavra e fez um pedido direto a Lula.\nLEO: Pediu o quê?\nANA: Cobrou que o presidente indique uma mulher negra para a vaga aberta no Supremo Tribunal Federal.\nLEO: Sem arrodeio.\nANA: Ela disse que o avanço da pauta racial—\nLEO: —Exige representatividade no topo do Judiciário, né?\nANA: Exatamente o que ela falou.\nLEO: E qual foi a reação?\nANA: O presidente ouviu em silêncio, mas os bastidores de Brasília mostram que a decisão tá bem dividida.\nLEO: Negociação pura.\nANA: Circula a informação de que ele avalia indicar um homem com perfil de diálogo forte com os senadores pra evitar sobressaltos na sabatina.\nLEO: Uma escolha política pura versus a pressão dos movimentos sociais.\nANA: É o dilema que o Palácio do Planalto tá enfrentando nesta reta final de ano.\nLEO: Pra fechar essa rodada de política, como tá a transição no Ministério da Fazenda?\nANA: Os trabalhos nos bastidores já começaram no fim de semana.\nLEO: O Trabuco já conversou com a equipe atual?\nANA: Sim. O futuro ministro Luiz Carlos Trabuco ligou para o atual ocupante do cargo, Dario Durigan, e os dois iniciaram a troca de informações.\nLEO: No sábado as meninas contaram aqui no podcast sobre a indicação do Trabuco, né?\nANA: Isso, você lembra bem. O anúncio do nome do presidente do conselho do Bradesco gerou ruído na esquerda, mas agradou ao mercado financeiro.\nLEO: E essa conversa rápida no fim de semana serviu pra quê?\nANA: Pra alinhar o calendário de reuniões e começar—\nLEO: —A troca dos relatórios de receita?\nANA: Isso, e o detalhamento das contas do ano que vem.\nLEO: Vai ter visita presencial lá?\nANA: A previsão é de que Trabuco vá a Brasília nos próximos dias pra se reunir pessoalmente com os secretários da pasta.\nLEO: Transição sem sobressalto é o que a economia precisa pra fechar o ano em paz.\nANA: É exatamente o recado de estabilidade que o governo quer passar pros investidores e pro mercado internacional.\n---\nLEO: Falando em cenário internacional, a diplomacia asiática acompanhou uma cena bem curiosa nesta segunda.\nANA: O líder norte-coreano Kim Jong-un cruzou a fronteira rumo à China.\nLEO: De trem?\nANA: No lendário trem blindado verde-oliva dele.\nLEO: Esse trem é famoso.\nANA: É praticamente um bunker sobre trilhos.\nLEO: Vai devagarzinho, né?\nANA: É superpesado por causa da blindagem de aço reforçado, então não passa de cinquenta quilômetros por hora.\nLEO: Demora uma eternidade a viagem.\nANA: Mas tem todo o conforto por dentro, com salas de reunião, restaurante gourmet e proteção reforçada contra ataques químicos e bombas.\nLEO: Ele foi conversar com quem em Pequim?\nANA: Foi se encontrar pessoalmente com o presidente chinês, Xi Jinping.\nLEO: É a segunda reunião dos dois só este ano.\nANA: Isso mostra que o alinhamento político e militar entre os dois países tá ficando cada vez mais próximo.\nLEO: Num momento em que a Ásia vive um ambiente de tensão forte.\nANA: Exatamente. A China reforça a posição de principal fiadora econômica e protetora diplomática do regime norte-coreano.\nLEO: E o convite veio direto de Pequim.\nANA: O governo chinês quer manter Pyongyang alinhada nas negociações geopolíticas da região.\nLEO: Enquanto o trem cruza a Ásia, nos Estados Unidos a Justiça travou uma execução militar histórica.\nANA: Um juiz federal suspendeu temporariamente a morte por fuzilamento do ex-militar Nidal Hasan.\nLEO: Aquele ex-major do Exército americano?\nANA: Ele mesmo. Foi condenado pelo massacre cometido em dois mil e nove na base militar de Fort Hood, lá no Texas.\nLEO: Ele matou treze pessoas na época.\nANA: Treze pessoas mortas e trinta e duas feridas em um ataque a tiros dentro de uma unidade médica.\nLEO: Tava marcada pra esta semana?\nANA: Tava prevista para quinta-feira, dia três de dezembro, na base militar de Fort Leavenworth, no Kansas.\nLEO: Por que pararam a execução?\nANA: O juiz Anthony Mattivi aceitou um pedido de habeas corpus da defesa pra ter mais tempo de contestar a sentença.\nLEO: Tipo o quê?\nANA: Hasan alega que teve os direitos constitucionais violados no julgamento de dois mil e treze porque foi impedido de usar a defesa que queria.\nLEO: Qual era essa tese?\nANA: Ele pretendia argumentar que matou as vítimas para defender o Talibã no Afeganistão das tropas americanas.\nLEO: Entendi.\nANA: Além disso, a defesa contestou decisões sobre a data e o método de execução.\nLEO: Teve aquela polêmica pesada com o secretário de Defesa, né?\nANA: Teve sim. O secretário Pete Hegseth chegou a propor a transmissão da execução ao vivo pela internet.\nLEO: Ideia absurda.\nANA: Provocou reações muito duras dentro e fora dos Estados Unidos por transformar a pena de morte num espetáculo público.\nLEO: Trump teve que intervir?\nANA: Trump cancelou a transmissão online, mas manteve a autorização pra presença de testemunhas e familiares no local.\nLEO: Se acontecer, vai ser uma execução—\nANA: —Uma execução inédita em muitas décadas?\nLEO: Isso mesmo.\nANA: Seria a primeira execução de um militar americano desde mil novecentos e sessenta e um.\nLEO: E por pelotão de fuzilamento?\nANA: Por fuzilamento nas Forças Armadas não ocorre desde mil novecentos e quarenta e cinco.\nLEO: O governo americano tentou barrar esse adiamento?\nANA: A administração Trump argumentou na Justiça que suspender a execução prejudica o sentimento de justiça das famílias das vítimas.\nLEO: Mas o juiz preferiu dar o tempo regimental pra análise do recurso.\nANA: Isso. A análise do habeas corpus vai desdobrar mais etapas legais antes de qualquer decisão final.\nLEO: Na Europa, a Justiça francesa confirmou a condenação de um ex-chefe de Estado.\nANA: A Corte de Apelação de Paris manteve a sentença contra o ex-presidente Nicolas Sarkozy.\nLEO: Ele foi condenado por qual crime?\nANA: Por conspiração criminosa em uma investigação sobre arrecadação de recursos ilegais da Líbia pra campanha eleitoral dele em dois mil e sete.\nLEO: Ele vai preso imediatamente?\nANA: O juiz descartou a ida imediata de Sarkozy pra prisão neste momento.\nLEO: Teve alguma acusação retirada?\nANA: Ele foi considerado inocente da acusação de corrupção passiva.\nLEO: Por qual motivo?\nANA: O tribunal entendeu que ele tinha imunidade presidencial na época em que os fatos de corrupção teriam ocorrido.\nLEO: Mas a associação criminosa continuou valendo.\nANA: Continuou firme. É mais um capítulo pesado na crise jurídica que envolve a trajetória política do ex-presidente.\nLEO: E no setor de defesa global, nove países assinaram um acordo inédito nesta segunda.\nANA: Foi criado o primeiro banco de desenvolvimento voltado exclusivamente para o setor de defesa no mundo.\nLEO: Conhecido pela sigla DSRB.\nANA: Isso. A iniciativa foi liderada pelo Canadá e já conseguiu reunir cerca de quatro bilhões de dólares em capital inicial.\nLEO: Quatro bilhões de dólares pra começar?\nANA: Exatamente. A ideia é financiar projetos de tecnologia militar e fortalecer a indústria de defesa entre as nações participantes.\nLEO: Com o cenário mundial incerto, cooperação militar virou prioridade até no setor financeiro.\nANA: Os governos buscam garantir autonomia de suprimentos e inovação sem depender de um único fornecedor.\nLEO: Pra fechar a parte internacional, teve mensagem diplomática do Palácio do Planalto pra Espanha.\nANA: O presidente Lula parabenizou Alberto Núñez Feijóo pela vitória da direita nas eleições parlamentares espanholas.\nLEO: A votação aconteceu no domingo.\nANA: Venceu a oposição conservadora. Lula usou as redes sociais pra declarar que a vontade do povo nas urnas é soberana.\nLEO: E desejou bom mandato.\nANA: Afirmou ter a expectativa de que o novo líder saiba guiar o país europeu com habilidade e respeito democrático.\nLEO: Mantendo a postura institucional nas relações bilaterais.\nANA: Fundamental pra preservar acordos comerciais entre o Brasil e os países da União Europeia.\n---\nLEO: Chegando no terreno das finanças, o Tesouro Nacional apresentou o relatório da dívida pública federal nesta segunda.\nANA: E os números chamaram a atenção pelo crescimento acelerado no mês de outubro.\nLEO: O endividamento subiu quanto?\nANA: A dívida subiu mais de cento e dezoito bilhões de reais em apenas trinta dias, alcançando a marca de nove trilhões e quinhentos bilhões de reais.\nLEO: Peraí, em um mês só?\nANA: Em trinta dias. É um crescimento de um vírgula vinte e cinco por cento em relação a setembro.\nLEO: Primeira vez acima de nove trilhões e meio?\nANA: É sim. Lembrando que o indicador tinha ultrapassado a barreira dos nove trilhões em maio deste ano.\nLEO: E o que explica uma subida tão rápida?\nANA: O ponto principal é que mais de noventa e seis por cento desse aumento veio unicamente da incorporação de juros.\nLEO: Como assim?\nANA: Não foram novos gastos do governo ou novos programas contratados. Foi a taxa de juros incidente sobre o estoque que já existia.\nLEO: O famoso juro sobre juro.\nANA: Perfeito. A apropriação de juros somou mais de cento e treze bilhões de reais só em outubro.\nLEO: E emissão de novos títulos?\nANA: Correspondeu a apenas três vírgula oito por cento da alta, totalizando cerca de quatro vírgula quatro bilhões de reais.\nLEO: Isso mostra como a taxa Selic elevada encarece o custo da dívida do país.\nANA: Mostra com clareza. O custo médio da dívida pública subiu de doze vírgula sessenta e três por cento para doze vírgula setenta e dois por cento ao ano.\nLEO: O Tesouro divulgou alguma projeção pra onde a dívida vai até dezembro?\nANA: O Plano Anual de Financiamento projeta que a dívida feche o ano entre nove trilhões e setecentos bilhões e dez trilhões e trezentos bilhões de reais.\nLEO: Isso significa uma alta expressiva em dois mil e vinte e sete.\nANA: Em relação ao encerramento do ano passado, representa um crescimento acumulado entre doze por cento e dezenove por cento.\nLEO: E o prazo médio pra pagar esses títulos do governo?\nANA: Registrou uma pequena queda, passando de quatro vírgula dez anos para quatro vírgula zero quatro anos.\nLEO: Pras pessoas que estão ouvindo a gente agora no carro, como é que dá pra entender esse número?\nANA: Imagina que o Tesouro é como uma família que acumulou um saldo devedor grande no cartão de crédito.\nLEO: Quando cê só paga o mínimo?\nANA: Exato. Mesmo que a família não compre nada novo na farmácia ou no mercado, a taxa de juros do cartão faz a dívida crescer sozinha no mês seguinte.\nLEO: E pra cobrir esse valor cobrado pelos bancos—\nANA: —O governo precisa separar uma fatia gigante do orçamento cobrado via impostos?\nLEO: Isso.\nANA: Exatamente. A receita gerada pela arrecadação acaba comprometida com o pagamento de juros em vez de virar investimento em saneamento, segurança ou saúde.\nLEO: E olhando pra economia real das empresas e trabalhadores, o Ministério do Trabalho divulgou o saldo do Caged.\nANA: E o resultado da geração de empregos formais em outubro trouxe um balde de água fria.\nLEO: Criou poucas vagas com carteira assinada?\nANA: Foram apenas três mil duascentas e setenta e uma novas vagas abertas no país inteiro.\nLEO: Três mil vagas no Brasil inteiro?\nANA: Exatamente. Esse foi o pior resultado para um mês de outubro em todo o atual mandato do presidente Lula.\nLEO: Em relação ao mesmo mês do ano passado caiu quanto?\nANA: A queda foi de noventa e seis vírgula dois por cento na comparação com outubro do ano passado.\nLEO: Qual foi o motivo dessa paralisação no ritmo de contratações?\nANA: Teve um volume muito alto de desligamentos. O país registrou mais de dois milhões e cem mil contratações, mas teve praticamente o mesmo número de demissões.\nLEO: Um saldo praticamente nulo.\nANA: Um empate técnico na prática. Setores como a agropecuária e a construção civil reduziram as contratações com a chegada do fim de ano.\nLEO: Mesmo com a taxa de desemprego geral em níveis baixos.\nANA: A taxa média de desemprego ficou em cinco vírgula um por cento no trimestre, mas a falta de saldo positivo no Caged acendeu um sinal de preocupação no governo.\nLEO: Já na bolsa de valores, a segunda-feira encerrou em tom festivo pro mercado de ações.\nANA: O Ibovespa subiu um por cento e fechou encostado na marca dos cento e setenta e oito mil pontos.\nLEO: Fechando novembro em alta.\nANA: Consolidou o melhor mês do ano para o índice acionário desde o mês de janeiro.\nLEO: E no mercado de câmbio?\nANA: O dólar subiu zero vírgula noventa e sete por cento e encerrou o dia vendido a cinco reais e cinquenta e sete centavos.\nLEO: Acompanhou a tendência de valorização da moeda americana no mundo todo.\nANA: Exato. O dólar se fortaleceu em nível global frente às moedas de países emergentes.\nLEO: E quais foram os destaques das empresas na bolsa durante o mês?\nANA: A ação da Magazine Luiza teve uma das maiores valorizações de novembro, subindo forte.\nLEO: E na lanterna do mês?\nANA: As empresas do setor de petróleo puxaram as quedas por causa do recuo nas cotações internacionais da commodity.\nLEO: E no setor de indústria pesada, a Gerdau tomou uma decisão estratégica pra dois mil e vinte e sete.\nANA: A empresa aprovou a redução de verbas destinadas a novos projetos de expansão para focar na manutenção das usinas existentes.\nLEO: Quanto dinheiro mudou de finalidade?\nANA: O orçamento pra crescimento perdeu oitocentos milhões de reais, enquanto a manutenção fabril vai receber três bilhões de reais.\nLEO: Preferiram assegurar a eficiência operacional do parque industrial atual.\nANA: É uma postura conservadora frente à concorrência do aço vindo do exterior e aos juros altos no ambiente doméstico.\nLEO: Pra encerrar este bloco de finanças, a agência de cibersegurança da Alemanha fez um alerta importante sobre o sistema bancário.\nANA: O órgão federal alemão tá investigando se um padrão global de criptografia foi comprometido por hackers.\nLEO: Qual é o nome do padrão?\nANA: O RSA-2048.\nLEO: Nunca ouvi falar desse código.\nANA: É a tecnologia matemática que garante o sigilo de dados em transações bancárias, e-mails protegidos e compras online no mundo inteiro.\nLEO: Se essa barreira for quebrada—\nANA: —As operações financeiras na internet podem perder a segurança digital?\nLEO: Exatamente isso.\nANA: O algoritmo se baseia na extrema dificuldade computacional de fatorar números primos gigantescos.\nLEO: Se alguém encontrou uma falha...\nANA: Os peritos alemães estão verificando se o achado é real ou se foi um erro de análise, pra evitar pânico no setor bancário.\nLEO: Tomara que seja alarme falso, senão o impacto vai ser gigantesco pro mundo todo.\nANA: É a espinha dorsal de toda a segurança da informação do mercado financeiro global.\n---\nLEO: Olhando pros dados do mercado de trabalho e de renda que saíram hoje, tem muita coisa pra gente analisar com cuidado.\nANA: O IBGE divulgou um levantamento detalhado sobre os rendimentos das famílias brasileiras e escancarou a desigualdade social no país.\nLEO: Os números do topo e da base continuam distantes?\nANA: Distantes demais. O estudo mostra que a fatia dos dez por cento mais ricos recebe, em média, trinta e quatro vezes mais do que os dez por cento mais pobres.\nLEO: Trinta e quatro vezes?\nANA: Exatamente isso.\nLEO: É uma diferença absurda.\nANA: É um fosso estrutural. Quando cê olha pra renda média familiar, o topo acumula uma renda mensal que a base levaria décadas pra alcançar.\nLEO: E regionalmente falando?\nANA: Teve um destaque interessante na Paraíba.\nLEO: O que rolou por lá?\nANA: O rendimento médio mensal das famílias paraibanas chegou a seis mil seiscentos e oitenta e oito reais e dezenove centavos.\nLEO: Superou a média do Nordeste?\nANA: Superou a média regional com bastante folga.\nLEO: O que impulsionou esse resultado?\nANA: Houve uma expansão no emprego formal em setores de serviços, além do impacto dos programas de transferência de renda e da formalização de pequenos negócios.\nLEO: Mas pra conseguir vaga com carteira assinada e salário melhor, a exigência do mercado só aumenta.\nANA: Exatamente. O mercado de trabalho atual exige competências digitais até pra funções consideradas de entrada.\nLEO: O jovem de hoje mexe no celular o dia todo, mas na hora de fazer uma planilha—\nANA: —Enfrenta uma trava enorme no computador?\nLEO: Isso mesmo.\nANA: É uma realidade frequente. Usar redes sociais no telefone é muito diferente de operar um editor de texto ou montar fórmulas numa planilha.\nLEO: E pra mudar esse cenário no Ceará?\nANA: O Instituto Centro de Ensino Tecnológico, o Centec, abriu inscrições pra cursos inteiramente gratuitos de informática na Grande Fortaleza.\nLEO: Quem pode participar?\nANA: Jovens a partir de dezesseis anos que tenham pelo menos o ensino fundamental incompleto.\nLEO: Quanto tempo dura o curso?\nANA: A formação básica tem quarenta horas de carga horária presencial ou online nos Centros Vocacionais Tecnológicos.\nLEO: Eles ensinam o quê?\nANA: Desde o funcionamento básico de programas até o uso prático de planilhas e apresentações.\nLEO: E tem módulo sobre inteligência artificial?\nANA: Tem sim. Eles lançaram opções focadas em introdução ao ChatGPT e ferramentas de inteligência artificial generativa aplicadas ao trabalho.\nLEO: Que legal.\nANA: É uma forma concreta de preparar esses jovens pra vagas que hoje cobram produtividade digital logo no primeiro dia.\nLEO: E sobre abertura de postos de trabalho, em Salvador—\nANA: —Teve uma novidade boa pro setor de logística?\nLEO: Isso mesmo. Um grande centro de distribuição abriu mais de quatrocentas oportunidades de emprego de uma vez só na capital baiana.\nLEO: Quatrocentas vagas num único local?\nANA: Exato, abrangendo funções operacionais, de estoque, transporte e gestão de almoxarifado.\nLEO: E pro pessoal do Rio de Janeiro?\nANA: No Jacarezinho, um projeto de capacitação técnica em manutenção de celulares permitiu que dezenas de jovens locais começassem a gerar renda extra imediata prestando serviços no próprio bairro.\nLEO: Aprende a consertar aparelho e já fatora.\nANA: É o empreendedorismo comunitário funcionando na prática como alternativa pro orçamento familiar.\n---\nLEO: Mudando o assunto pro futebol, o torcedor do Santos teve uma notícia bem amarga no departamento médico nesta segunda-feira.\nANA: O zagueiro João Alencar passou por exames de imagem que confirmaram a gravidade da lesão sofrida no último domingo.\nLEO: Foi no jogo contra o Vitória?\nANA: Isso, no confronto pela trigésima sétima rodada do Campeonato Brasileiro, em Salvador.\nLEO: Qual foi o diagnóstico exato?\nANA: Ele sofreu uma ruptura ligamentar completa no joelho esquerdo e vai ter que passar por cirurgia nos próximos dias.\nLEO: Quanto tempo parado?\nANA: A previsão mínima de recuperação é de seis meses, mas os médicos alertam que o prazo pode ser ainda maior.\nLEO: Poxa, que lamentável.\nANA: Um balde de água fria total na carreira desse jovem de dezenove anos, que vivia um momento brilhante no time principal.\nLEO: Ele ganhou a posição quando o Lucas Veríssimo—\nANA: —Se machucou no meio da temporada?\nLEO: Isso.\nANA: Exatamente. O Menino da Vila assumiu a titularidade, disputou sete partidas seguidas com atuações muito seguras e já estava nos planos pra dois mil e vinte e sete.\nLEO: Tem contrato até quando?\nANA: Ele renovou e tem contrato com o Peixe até junho de dois mil e trinta.\nLEO: Só que agora perde todo o primeiro semestre.\nANA: Não joga o Campeonato Paulista nem o começo das outras competições de dois mil e vinte e sete.\nLEO: E pro jogo decisivo de quarta-feira contra o Botafogo?\nANA: A boa notícia pro técnico Cuca é que o Lucas Veríssimo concluiu o tratamento da lesão muscular e volta a ficar à disposição.\nLEO: Menos mal.\nANA: Mas pra montagem do elenco do ano que vem, a diretoria vai ter que ir atrás de reforços pra zaga.\nLEO: Tem nomes especulados?\nANA: O zagueiro Nino e o retorno do Joaquim continuam sendo fortemente avaliados pela comissão técnica.\nLEO: E do outro lado do oceano, a rodada da Premier League inglesa continua gerando polêmica pesada nos bastidores.\nANA: A diretoria do Manchester City tomou uma atitude rara e enviou um documento oficial para a comissão de arbitragem do futebol inglês.\nLEO: Pediram explicação de quê?\nANA: O City cobrou esclarecimentos formais sobre cinco lances polêmicos ocorridos no empate por dois a dois contra o Arsenal.\nLEO: Cinco lances no mesmo jogo?\nANA: Exato. Eles contestam dois pênaltis não marcados a favor do time e três cartões amarelos mostrados aos atletas de Manchester.\nLEO: O clima esquentou de vez na arbitragem britânica.\nANA: Ficou tenso. E no mercado de transferências, a situação do meio-campista Mateo Kovacic deu o que falar hoje.\nLEO: O Al-Nassr quer o croata?\nANA: O clube da Arábia Saudita quer contratar o jogador na janela de transferências de janeiro, mas o Manchester City tá criando resistência.\nLEO: É por causa daquele fantasma das punições financeiras que o City tá enfrentando?\nANA: Exatamente. O jornalista Sam Lee explicou que o City corre o risco de sofrer punições por violações de regras financeiras e ficar proibido de registrar novos jogadores.\nLEO: Se liberar o Kovacic em janeiro—\nANA: —E depois não puder contratar um substituto, fica com o elenco desfalcado no meio do campeonato?\nLEO: Perfeito.\nANA: Esse é o grande receio da diretoria do clube inglês.\nLEO: Então o negócio em janeiro fica difícil.\nANA: Fica muito complicado. Por outro lado, a partir de janeiro o Kovacic entra nos últimos seis meses de contrato pro meio do ano.\nLEO: Ou seja, pode negociar pra sair de graça em junho de dois mil e vinte e sete.\nANA: Isso mesmo. O Al-Nassr pode preferir esperar o meio do ano e levar o atleta sem pagar nada de taxa de transferência pro Manchester City.\n---\nLEO: Agora trazendo as notícias pra nossa região, o morador de Rio Claro precisa prestar atenção na conta de água.\nANA: O Departamento Autônomo de Água e Esgoto, o Daae, confirmou que vai emitir um novo modelo de fatura a partir desta quarta-feira, dois de dezembro.\nLEO: Vai mudar a cor da conta?\nANA: O papel continua o mesmo que cê já conhece, mas a fatura vai ter um tamanho um pouco maior.\nLEO: E qual é a razão dessa mudança?\nANA: A adequação do setor de saneamento à Reforma Tributária, com a implantação da Nota Fiscal da Água e Saneamento Eletrônica, a NFAg.\nLEO: O que entra impresso no papel?\nANA: Vão constar agora o número da nota fiscal, a série, a chave de acesso, dados do IBS e da CBS, além de um QR Code pra consulta online.\nLEO: Mas o valor e o vencimento—\nANA: —Continuam destacados no mesmo local?\nLEO: Isso.\nANA: Continuam normais. O histórico de consumo, as informações sobre a qualidade da água e a indicação da estação de tratamento continuam lá.\nLEO: Se o morador tiver dúvida sobre a fatura nova?\nANA: Pode entrar em contato pelo atendimento do Daae no telefone zero oito cento zero dezenove zero quinhentos e cinco, que atende por ligação ou mensagens no WhatsApp.\nLEO: Ótimo. E vizinho a Rio Claro, o município de Itirapina publicou um decreto importante sobre a Represa do Broa.\nANA: A Secretaria de Turismo estabeleceu regras rígidas de acesso e postura para o Balneário Santo Antônio durante a alta temporada.\nLEO: Isso vale pra quais datas?\nANA: O decreto abrange dois períodos: de dezoito de dezembro a quatro de janeiro, e depois de quatro a onze de fevereiro, no Carnaval.\nLEO: E mexeram nos valores da portaria?\nANA: Mexeram bastante. Carros de passeio e caminhonetes vão pagar duzentos reais pra entrar no balneário.\nLEO: Duzentos reais por veículo?\nANA: Exatamente. Motocicletas pagam oitenta reais, vans de turismo sobem pra setecentos reais, e ônibus de excursão pagam três mil reais.\nLEO: Peraí, três mil reais por ônibus?\nANA: Exatamente esse o valor fixado pra empresas e grupos de turismo.\nLEO: E tem algum dia sem cobrança?\nANA: Às segundas e terças-feiras a entrada fica isenta de taxa.\nLEO: E na praia, a questão do som—\nANA: —Tá proibido totalmente. Qualquer caixa de som ou ruído excessivo tá vetado.\nLEO: Nem caixa portátil?\nANA: Proibido. Também tá vetada a venda ou o uso de copos e garrafas de vidro em toda a orla.\nLEO: E churrasqueira no calçadão?\nANA: Proibido montar cadeiras, mesas, churrasqueiras ou tendas no calçadão e nas áreas adjacentes.\nLEO: A Polícia Militar vai apoiar a fiscalização.\nANA: Vai ter o reforço da Atividade Delegada pra garantir o cumprimento do decreto sob pena de multa e apreensão do equipamento.\nLEO: E ainda em Rio Claro, uma conquista muito comemorada na área da habitação popular nesta segunda.\nANA: A prefeitura realizou o sorteio público de apartamentos do Residencial dos Bosques para cento e quarenta e quatro famílias da cidade.\nLEO: Cento e quarenta e quatro moradias entregues.\nANA: Um avanço enorme pro déficit habitacional e pra realização do sonho da casa própria dessas famílias.\nLEO: E no esporte da nossa cidade, os atletas da academia Black Diamond brilharam no Campeonato Brasileiro de Kickboxing, em Assis.\nANA: Eles voltaram pra Rio Claro trazendo três títulos nacionais na bagagem e várias medalhas.\nLEO: Parabéns aos nossos lutadores.\nANA: Resultado de muito treino e dedicação no esporte local.\n---\nLEO: Saindo dos assuntos da nossa região pra segurança pública nacional, o Palácio do Planalto confirmou uma mexida de peso no ministério.\nANA: O presidente anunciou que o vice-presidente Geraldo Alckmin vai assumir o novo Ministério da Segurança Pública.\nLEO: Alckmin deixa o Desenvolvimento?\nANA: Deixa o MDIC sim. Ele vai comandar essa pasta que nasce com a missão de articular as forças de segurança pelo país.\nLEO: E qual é o objetivo?\nANA: A prioridade dessa nova estrutura—\nLEO: —É integrar as polícias estaduais?\nANA: Isso. Promover a integração entre a União, os estados e os municípios no combate direto às facções criminosas e às milícias.\nLEO: Entendi.\nANA: O governo aguarda a promulgação da PEC da Segurança Pública pra publicar a medida provisória que cria oficialmente o ministério.\nLEO: Faz sentido a escolha do Alckmin.\nANA: Ele governou São Paulo por quatro mandatos e traz bagagem política pesada pra negociar com os governadores de oposição.\nLEO: Verdade.\nANA: E na área de saúde, teve um aval importante da Anvisa nesta segunda-feira.\nLEO: Liberação de remédio?\nANA: O registro da primeira caneta de semaglutida sintética com indicação na bula pra perda e controle de peso no Brasil.\nLEO: Como chama esse remédio novo?\nANA: O produto foi registrado com o nome de Moduclick.\nLEO: Ele é diferente do Ozempic?\nANA: O princípio ativo é exatamente o mesmo, mas o Moduclick é produzido por síntese química pura, em vez do processo biológico usado no Ozempic e no Wegovy.\nLEO: Que diferença isso faz?\nANA: Pensa na diferença entre esculpir uma chave do zero em metal ou cultivar uma planta em laboratório. A via sintética tem produção mais rápida e custos previsíveis.\nLEO: Entendi.\nANA: Além da obesidade e do diabetes tipo dois, a bula inclui o tratamento de inflamação no fígado associada à gordura.\nLEO: E a chegada de um concorrente sintético ajuda no bolso?\nANA: É o que a indústria espera. A tendência é aumentar a oferta no mercado e pressionar os preços pra baixo.\nLEO: Boa notícia.\nANA: Muito boa.\nLEO: E na ciência fundamental, uma pesquisa novíssima tá sacudindo o que a gente aprendeu na escola sobre a audição humana.\nANA: Pois é. Pesquisadores colocaram em xeque uma teoria que venceu o Prêmio Nobel de Medicina em mil novecentos e sessenta e um.\nLEO: Nobel derrubado?\nANA: Digamos que foi atualizado.\nLEO: Peraí, o que dizia a teoria antiga?\nANA: Acreditava-se que os sons graves e agudos faziam vibrar apenas pontos específicos e isolados da membrana no ouvido interno.\nLEO: E o que a nova pesquisa provou?\nANA: Que sons de baixa frequência causam vibrações sincronizadas em várias regiões distantes da cóclea ao mesmo tempo.\nLEO: Caramba!\nANA: É um comportamento mecânico que a ciência nunca tinha conseguido medir em tempo real até agora.\nLEO: Pros aparelhos de audição?\nANA: Muda tudo. A descoberta abre caminho pra redesenhar os algoritmos dos implantes cocleares.\nLEO: E o que melhora pro paciente?\nANA: Quem usa o implante vai conseguir distinguir vozes em ambientes barulhentos e ouvir música com uma precisão muito mais próxima do ouvido natural.\nLEO: Fantástico.\nANA: A tecnologia dando um salto a partir da física básica do nosso corpo.\nLEO: E valorizando os nossos professores, a educação teve o anúncio de uma premiação muito bacana nesta segunda.\nANA: A terceira Olimpíada de Professores de Matemática do Ensino Básico vai selecionar os vinte melhores educadores de escolas públicas do Brasil.\nLEO: Qual é o prêmio?\nANA: Uma viagem de imersão acadêmica pra Xangai, na China.\nLEO: Por que logo Xangai?\nANA: A China é reconhecida mundialmente pelos primeiros lugares que os estudantes de lá conquistam em exames internacionais de matemática.\nLEO: Faz sentido.\nANA: Os vinte professores de matemática premiados vão passar semanas conhecendo na prática o modelo de ensino e as técnicas pedagógicas chinesas.\nLEO: Que experiência incrível.\nANA: Uma forma concreta de valorizar o docente brasileiro e trazer inovação pra sala de aula pública.\nLEO: E no mundo do entretenimento, os fãs de cinema ficaram intrigados com uma decisão recente da Marvel.\nANA: O estúdio confirmou que não vai lançar nenhum filme nos cinemas durante um ano inteiro.\nLEO: No intervalo entre Vingadores Doutor Destino e Guerras Secretas?\nANA: Exatamente. O primeiro chega em dezembro de dois mil e vinte e seis e a sequência só vem um tempo depois, sem nenhum lançamento no meio.\nLEO: Ué, mas nos outros Vingadores—\nANA: —Eles lançavam filmes no meio?\nLEO: Isso, entre Guerra Infinita e Ultimato teve Capitã Marvel e Homem-Formiga.\nANA: Pois é. Mas os diretores Joe e Anthony Russo explicaram que as consequências dos eventos do Doutor Destino são tão drásticas que qualquer outro filme no meio quebraria a tensão.\nLEO: Querem criar expectativa.\nANA: Querem manter o impacto da narrativa sem distrações pro espectador.\n---\nLEO: Passando pro nosso bloco de fé e história, tem achados fascinantes surgindo do subsolo da Turquia.\nANA: Equipes de restauração retiraram quase três mil toneladas de entulho acumuladas nos níveis subterrâneos da Santa Sofia, em Istambul.\nLEO: Três mil toneladas de entulho?\nANA: Muita sujeira acumulada ao longo dos séculos. O trabalho de limpeza revelou uma rede com nove túneis interligados sob o monumento.\nLEO: De que época é isso?\nANA: Um dos túneis esculpidos na rocha tem mais de cento e cinquenta metros e é anterior à construção da basílica por Justiniano no século sexto.\nLEO: Que massa.\nANA: Ele servia como sistema de drenagem de uma antiga grande avenida romana que passava por ali.\nLEO: E a câmara funerária?\nANA: Os arqueólogos encontraram um hypogeum, uma estrutura de quatro salas subterrâneas sob o Jardim do Vizir, ao lado da antiga cozinha otomana.\nLEO: Vão abrir pro público?\nANA: O Ministério da Cultura turco confirmou que o plano é abrir esses túneis e câmaras pra visitação assim que a restauração terminar.\nLEO: Imagina caminhar por lá.\nANA: É um mergulho direto nas camadas do Império Bizantino e Otomano.\nLEO: E descendo mais pro sul no Oriente Médio, arqueólogos no Iraque encontraram registros do nascimento da escrita.\nANA: A equipe da Universidade Sapienza de Roma escavou uma pequena placa de argila com inscrições em proto-cuneiforme nas ruínas de Tell Zurghul.\nLEO: Achou o quê lá?\nANA: Essa plaqueta é um dos registros de escrita mais antigos já encontrados fora da região de Uruk, datando do final do quarto milênio antes de Cristo.\nLEO: O que é proto-cuneiforme?\nANA: É o ancestral da escrita cuneiforme. Não era uma língua completa ainda com frases e verbos.\nLEO: Como é que funcionava?\nANA: O escriba desenhava símbolos simples—\nLEO: —Pra representar as quantidades de produto?\nANA: Exato. Uma contabilidade primitiva pra registrar mercadorias.\nLEO: Que nem emoji no celular?\nANA: Perfeita comparação. E a plaqueta registrava o envio de grandes lotes de peixes e quinhentos cestos de vime.\nLEO: Sensacional.\nANA: Mostra como a necessidade do comércio e da gestão pública deu origem à escrita na civilização.\nLEO: E pra fechar, outro achado arqueológico na Turquia promete lançar luz sobre as origens do cristianismo.\nANA: Arqueólogos estão estudando uma basílica submersa no Lago Askanios, na cidade de Iznik, que é a antiga Niceia.\nLEO: A basílica tá embaixo d'água?\nANA: Está a cerca de dois metros de profundidade. As escavações revelaram que ela foi construída no século quatro sobre um cemitério ainda mais antigo.\nLEO: Que mártir?\nANA: A tradição indica que o local marcava o sepultamento de São Neófito, martirizado no século três por se recusar a cultuar os deuses romanos.\nLEO: O Concílio de Niceia!\nANA: Isso mesmo. O historiador Eusébio de Cesareia relatou que em trezentos e vinte e cinco o imperador Constantino reuniu mais de três mil bispos em um local de culto antes de ir pro palácio.\nLEO: E foi nessa igreja submersa?\nANA: É a hipótese principal dos arqueólogos. Ela seria o local de culto expandido onde os líderes cristãos se encontraram pela primeira vez pra elaborar o Credo Niceno.\nLEO: Que achado histórico.\nANA: A arqueologia trazendo à tona as estruturas físicas onde os debates teológicos moldaram o pensamento ocidental.\n---\nLEO: E abrindo a nossa rodada rápida de notícias, o líder norte-coreano Kim Jong-un embarcou numa viagem internacional raríssima.\nANA: Ele deixou a capital Pyongyang em um trem blindado rumo à China a convite do presidente Xi Jinping.\nLEO: De trem?\nANA: É um trem presidencial com proteção reforçada contra ataques. Ele evita voar sempre que possível.\nLEO: Deve ser bem devagar.\nANA: É sim, mas conta com salas de reunião e comunicações criptografadas pra ele despachar no caminho.\nLEO: Entendi.\nANA: Esse vai ser o segundo encontro presencial entre os dois líderes só neste ano.\nLEO: E da Ásia pra Europa, o ex-presidente francês Nicolas Sarkozy sofreu uma derrota dura nos tribunais de Paris.\nANA: A corte de apelação manteve a condenação dele por conspiração criminosa.\nLEO: Aquele caso da Líbia?\nANA: Esse mesmo. O processo apura o financiamento ilegal de recursos líbios na campanha eleitoral dele.\nLEO: Vai preso agora?\nANA: Por enquanto não. O juiz descartou o envio imediato pra prisão devido a recursos pendentes.\nLEO: Entendi.\nANA: Mas a condenação em segunda instância complica bastante a situação jurídica do ex-presidente.\nLEO: No mercado financeiro brasileiro, os números da dívida pública federal acenderam um sinal de alerta em outubro.\nANA: O Tesouro Nacional informou que o endividamento do governo cresceu mais de cento e dezessete bilhões de reais em um único mês.\nLEO: Quanto deu o total?\nANA: O estoque acumulado atingiu nove trilhões e quinhentos bilhões de reais.\nLEO: Nove trilhões?\nANA: Uma alta de mais de doze por cento só no acumulado de dois mil e vinte e seis.\nLEO: Pesado.\nANA: O crescimento reflete a emissão de novos títulos pra cobrir déficits e o pagamento dos juros da dívida existente.\nLEO: Por outro lado, a bolsa de valores teve uma segunda-feira de alívio e comemoração na Faria Lima.\nANA: O Ibovespa avançou um por cento e encerrou o dia bem pertinho dos cento e setenta e oito mil pontos.\nLEO: Fechando novembro no alto.\nANA: Foi o melhor desempenho mensal da bolsa desde janeiro deste ano.\nLEO: E o dólar?\nANA: O dólar comercial subiu um pouco e fechou cotado em cinco reais e cinquenta e sete centavos.\nLEO: Já no futebol, o departamento médico do Santos confirmou uma notícia péssima pra comissão técnica.\nANA: O zagueiro João Alencar sofreu uma lesão gravíssima no joelho durante os treinos da equipe.\nLEO: Rompeu o ligamento?\nANA: Infelizmente sim. Os exames confirmaram a ruptura total dos ligamentos cruzados.\nLEO: Caramba!\nANA: O jogador vai passar por cirurgia e tá oficialmente fora de toda a temporada de dois mil e vinte e sete.\nLEO: Que azar do garoto.\nANA: Uma perda enorme pro elenco e pros planos do clube no ano que vem.\nLEO: E na tecnologia automotiva, engenheiros americanos apresentaram uma espuma metálica que promete transformar a segurança dos carros.\nANA: O material absorve o impacto de acidentes e reduz a gravidade das colisões em até noventa e quatro por cento.\nLEO: Como funciona isso?\nANA: É uma estrutura ultra leve de metal poroso que se deforma de forma controlada pra dissipar a energia do choque.\nLEO: Incrível.\nANA: E os pesquisadores destacam que a espuma pode ser usada pra blindar as baterias de veículos elétricos contra incêndios.\nLEO: Evita que explodam?\nANA: Exatamente. Impede que a pancada atinja as células de lítio no assoalho do carro.\nLEO: Sensacional.\nANA: Já no campo da inteligência artificial, a desenvolvedora Anthropic decidiu adiar o treino do seu novo modelo Claude.\nLEO: Adiou por quanto tempo?\nANA: Por pelo menos seis semanas.\nLEO: Medo de espionagem?\nANA: Exatamente. O CEO da empresa admitiu o temor de que hackers chineses roubem a propriedade intelectual durante o processo.\nLEO: Querem blindar os servidores.\nANA: Eles vão aproveitar esse período pra reforçar a biossegurança digital e o controle do sistema de inteligência artificial.\nLEO: E no cenário nacional, o Palácio do Planalto recebeu uma cerimônia marcada pela entrega de títulos de terra.\nANA: O presidente Lula assinou a entrega de vinte e seis títulos de domínio beneficiando dezessete territórios quilombolas pelo país.\nLEO: No Mês da Consciência Negra.\nANA: Isso. O evento celebrou a data e incluiu a promessa de construção de dez novas Casas da Igualdade Racial em dois mil e vinte e sete.\nLEO: Quantas existem hoje?\nANA: Atualmente o Brasil conta com apenas seis unidades em funcionamento pra acolher vítimas de discriminação.\n---\nLEO: Você comentou sobre aquele crescimento de cento e dezessete bilhões na dívida pública do país. Como é que o governo faz pra gerenciar um rombo desse tamanho no dia a dia?\nANA: Ele faz isso através de um mecanismo financeiro conhecido como rolagem da dívida pública.\nLEO: Como funciona essa rolagem?\nANA: Imagina que você tem uma dívida grande no cartão de crédito no fim do mês. Se você não tem o valor total pra quitar essa fatura à vista, você pega um empréstimo com juros menores pra pagar a conta antiga e—\nLEO: —E joga o pagamento pra frente?\nANA: Exatamente. No caso do país, o Tesouro Nacional emite novos títulos públicos no mercado pra arrecadar dinheiro vivo e quitar os papéis antigos que estão vencendo.\nLEO: É trocar uma dívida que vence hoje por outra que vence depois.\nANA: Isso. O governo não paga o montante principal de uma vez, ele apenas renova os contratos de empréstimo com os investidores.\nLEO: Entendi a lógica.\nANA: O grande desafio desse processo é que a sustentabilidade da rolagem depende da taxa de juros básica e da confiança que os investidores têm na economia do país.\nLEO: Se ninguém quiser comprar esses títulos novos, o sistema trava.\nANA: Exato. Por isso o controle fiscal é tão observado pelos analistas de mercado.\n---\nLEO: Passamos hoje por canetas de emagrecimento sintéticas, túneis em Istambul, trem blindado na Ásia e até espuma metálica pra carros.\nANA: Um resumo bem completo de tudo que marcou as últimas vinte e quatro horas no Brasil e no mundo.\nLEO: A gente volta amanhã com mais notícias e aquele olhar atento de sempre.\nANA: Um ótimo resto de segunda-feira pra todo mundo e até amanhã.",
+   "manchete": "Lula anuncia Alckmin como ministro da Segurança Pública",
+   "audio_ok": true,
+   "apresentadores": [
+    "Ana",
+    "Leo"
    ]
   }
  ]
